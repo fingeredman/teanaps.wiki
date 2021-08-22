@@ -1,9 +1,6 @@
-# `TEANAPS` User Guide
+# `TEANAPS` OPEN API
 
----
-## `TEANAPS` OPEN API
-
-### ACCESS TOKEN 발급
+## ACCESS TOKEN 발급
 - 무분별한 API 사용을 방지하고자 `ACCESS TOKEN` 발급을 통해 API 접근권한을 관리합니다.
 - API 호출시 관리자 문의를 통해 발급받은 `ACCESS TOKEN`을 BODY에 포함해 요청해야 합니다. 
 - `ACCESS TOKEN` 발급은 관리자 이메일(admin@teanaps.com)로 아래 내용을 포함해 문의 바랍니다.
@@ -12,7 +9,7 @@
   - 소속 : 회사/대학교/연구소/그룹 등
   - 사용목적 : "~ 분석/구축 프로젝트" 수행시 감성분석 활용 등
 
-### `TEANAPS` OPEN API List
+## `TEANAPS` OPEN API 리스트
 
 > `TEANAPS` OPEN API는 `TEANAPS`에서 지원하는 텍스트 분석 기능을 REST API로 제공합니다. 모든 API는 비로그인 방식의 OPEN API로, 호출시 관리자 문의를 통해 발급받은 `ACCESS TOKEN`을 BODY에 포함해 전송해주셔야 합니다. 
 
@@ -29,7 +26,7 @@
     > Notes :  
     > - 평균응답속도는 무선 네트워크 환경에서 API를 요청하고 응답을 받는데 까지 걸리는 시간을 의미하며, 해당 시험결과는 1,000회 연속 API요청에 대한 응답속도의 평균입니다.
 
-### 상세정보
+## `TEANAPS` OPEN API References
 
 #### [T01-01] API 응답체크
 > REST API 동작여부와 ACCESS TOKEN의 유효성을 확인합니다.  
