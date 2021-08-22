@@ -12,7 +12,7 @@
 > fh = FileHandler()
 > ```
 
-- `teanaps.handler.FileHandler.save_data(file_name, data)` [[Top]](#teanaps-architecture)
+- `teanaps.handler.FileHandler.save_data(file_name, data)` [[Top]](https://github.com/fingeredman/teanaps/wiki/HANDLER#teanaps-api-documentation)
   - 데이터(변수, Pandas Dataframe 등)을 바이너리 파일로 저장합니다.
   - Parameters
     - *file_name (str) : 저장할 파일 경로 및 파일명. 최대 128자.*
@@ -27,7 +27,7 @@
     > fh.save_data("sample_list", sample_list)
     > ```
 
-- `teanaps.handler.FileHandler.load_data(file_name)` [[Top]](#teanaps-architecture)
+- `teanaps.handler.FileHandler.load_data(file_name)` [[Top]](https://github.com/fingeredman/teanaps/wiki/HANDLER#teanaps-api-documentation)
   - 데이터(변수, Pandas Dataframe 등)가 저장된 바이너리 파일을 불러와 변수에 저장합니다.
   - Parameters
     - *file_name (str) : 저장할 파일 경로 및 파일명. 최대 128자.*
@@ -47,7 +47,7 @@
     > ['리스트', '딕셔너리', '문자열', 'Pandas Dataframe', '등 변수를', '저장합니다.']
     > ```
 
-- `teanaps.handler.FileHandler.save_txt(file_name, line_list, encoding="utf-8", separator="\t")` [[Top]](#teanaps-architecture)
+- `teanaps.handler.FileHandler.save_txt(file_name, line_list, encoding="utf-8", separator="\t")` [[Top]](https://github.com/fingeredman/teanaps/wiki/HANDLER#teanaps-api-documentation)
   - 리스트에 저장된 텍스트를 텍스트 파일(.txt)로 저장합니다.
   - Parameters
     - *file_name (str) : 저장할 파일 경로 및 파일명. 최대 128자.*
@@ -69,7 +69,7 @@
     > fh.save_txt("file_name.txt", line_list[0], encoding="utf-8", separator="\t")
     > ```
 
-- `teanaps.handler.FileHandler.load_txt(file_name, encoding="utf-8", separator="\t")` [[Top]](#teanaps-architecture)
+- `teanaps.handler.FileHandler.load_txt(file_name, encoding="utf-8", separator="\t")` [[Top]](https://github.com/fingeredman/teanaps/wiki/HANDLER#teanaps-api-documentation)
   - 리스트에 저장된 텍스트를 텍스트 파일(.txt)로 저장합니다.
   - Parameters
     - *file_name (str) : 저장할 파일 경로 및 파일명. 최대 128자.*
@@ -99,7 +99,7 @@
     > ]
     > ```
 
-- `teanaps.handler.FileHandler.pdf_converter(input_filename, output_filename)` [[Top]](#teanaps-architecture)
+- `teanaps.handler.FileHandler.pdf_converter(input_filename, output_filename)` [[Top]](https://github.com/fingeredman/teanaps/wiki/HANDLER#teanaps-api-documentation)
   - PDF 형식(.pdf)의 파일에서 텍스트 정보만 추출하여 텍스트 파일(.txt)로 저장합니다.
   - Parameters
     - *input_filename (str) : 텍스트를 추출할 PDF 파일명. 최대 128자.*
@@ -115,7 +115,7 @@
     > fh.pdf_converter(input_filename, output_filename)
     > ```
 
-- `teanaps.handler.FileHandler.docx_converter(input_filename, output_filename)` [[Top]](#teanaps-architecture)
+- `teanaps.handler.FileHandler.docx_converter(input_filename, output_filename)` [[Top]](https://github.com/fingeredman/teanaps/wiki/HANDLER#teanaps-api-documentation)
   - MS-Word 형식(.docx)의 파일에서 텍스트 정보만 추출하여 텍스트 파일(.txt)로 저장합니다.
   - Parameters
     - *input_filename (str) : 텍스트를 추출할 MS-Word 파일명. 최대 128자.*
@@ -131,7 +131,7 @@
     > fh.docx_converter(input_filename, output_filename)
     > ```
 
-- `teanaps.handler.FileHandler.pptx_converter(input_filename, output_filename)` [[Top]](#teanaps-architecture)
+- `teanaps.handler.FileHandler.pptx_converter(input_filename, output_filename)` [[Top]](https://github.com/fingeredman/teanaps/wiki/HANDLER#teanaps-api-documentation)
   - MS-PowerPoint 형식(.pptx)의 파일에서 텍스트 정보만 추출하여 텍스트 파일(.txt)로 저장합니다.
   - Parameters
     - *input_filename (str) : 텍스트를 추출할 MS-PowerPoint 파일명. 최대 128자.*
@@ -161,7 +161,7 @@
 > - `MessageHandler`는 `Slack` 메신저를 통해 메시지를 발송합니다.
 > - `webhook_url`은 `Slack` 회원가입 후 [Slack API Webhook URL](https://api.slack.com/messaging/webhooks) 페이지에서 발급 가능합니다.
 
-- `teanaps.nlp.MessageHandler.send_slack_msg(message)` [[Top]](#teanaps-architecture)
+- `teanaps.nlp.MessageHandler.send_slack_msg(message)` [[Top]](https://github.com/fingeredman/teanaps/wiki/HANDLER#teanaps-api-documentation)
   - `Webhook URL`에 연결된 `Slack`으로 메시지를 발송합니다.
   - Parameters
     - *message (str) : 한국어 또는 영어로 구성된 문장.*
@@ -188,7 +188,7 @@
 > Notes :  
 > - `QueueHandler`는 `thread_count`의 수 만큼 요청된 함수를 동시에 순차적으로 처리합니다.
 
-- `teanaps.nlp.QueueHandler.add_lambda(function, parmeter_dict)` [[Top]](#teanaps-architecture)
+- `teanaps.nlp.QueueHandler.add_lambda(function, parmeter_dict)` [[Top]](https://github.com/fingeredman/teanaps/wiki/HANDLER#teanaps-api-documentation)
   - 수행할 작업들이 저장된 큐 (Queue)에 작업을 추가합니다.`Webhook URL`에 연결된 `Slack`으로 메시지를 발송합니다.
   - Parameters
     - *function (function) : 특정 작업을 수행하는 함수.*
@@ -229,7 +229,7 @@
     > done : 0 lamda left.
     > ```
 
-- `teanaps.nlp.QueueHandler.get_result()` [[Top]](#teanaps-architecture)
+- `teanaps.nlp.QueueHandler.get_result()` [[Top]](https://github.com/fingeredman/teanaps/wiki/HANDLER#teanaps-api-documentation)
   - 수행할 작업들이 저장된 큐 (Queue)에 작업을 추가합니다.`Webhook URL`에 연결된 `Slack`으로 메시지를 발송합니다.
   - Parameters
     - *None*
