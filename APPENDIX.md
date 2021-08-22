@@ -1,9 +1,6 @@
-# `TEANAPS` User Guide
+# Appendix
 
----
-## Appendix
-
-### `TEANAPS` 성능평가 결과
+## `TEANAPS` 성능평가 결과
 - 형태소 분리 및 품사태깅
 
     - 특징
@@ -107,7 +104,7 @@
       > **>>** "*<충청북도\:LC> <청주\:LC>는 교육의 도시입니다.*"  
       > ![validation_ner_ex5](../../data/sample_image/validation_ner_ex5.png)
 
-### `TEANAPS` 형태소 품사태그표
+## `TEANAPS` 형태소 품사태그표
 - `TEANAPS` 형태소 분석기의 형태소 품사태그는 `세종말뭉치 품사태그`를 기본으로 하여 아래와 같이 통일하여 사용합니다.  
 
     > | 구분        | 품사                       | `TEANAPS` | 세종 | MeCab     | Okt                                                   | KKMA                           |
@@ -160,7 +157,7 @@
     > |             | 한자                       | OL      | SH   | SH        | AlphaForeign                                          | OH                             |
     > |             | 숫자                       | SN      | SN   | SN        |                                                       | ON                             |
 
-### `TEANAPS` 개체명 태그표
+## `TEANAPS` 개체명 태그표
 - `TEANAPS` 개체명 인식기의 개체명 태그는 총 16종으로 구분됩니다. 
 - 개체명 태그의 종류 및 구분은 [정보통신단체표준(TTAS)](http://committee.tta.or.kr/data/standard_view.jsp?nowPage=32&pk_num=TTAK.KO-10.0852&nowSu=318&rn=1)을 따릅니다.
 
