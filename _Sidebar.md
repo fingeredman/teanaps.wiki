@@ -1,65 +1,41 @@
-#### Contents
+Contents
 ---
-<details open>
-    <summary>
-        <b>About TEANAPS</b>
-    </summary>
-    &nbsp;&nbsp;&nbsp;&nbsp;<a href="http://www.naver.com">Notice</a><br>
-    &nbsp;&nbsp;&nbsp;&nbsp;<a href="http://www.naver.com">What can you do with TEANAPS?</a><br>
-    &nbsp;&nbsp;&nbsp;&nbsp;<a href="http://www.naver.com">Why TEANAPS?</a><br>
-<details open>
-    <summary>
-        <b>Intall TEANAPS</b>
-    </summary>
-    &nbsp;&nbsp;&nbsp;&nbsp;<a href="http://www.naver.com">Quick Start</a><br>
-    &nbsp;&nbsp;&nbsp;&nbsp;<a href="http://www.naver.com">Requirements</a><br>
-<details open>
-    <summary>
-        <b>Web Scrapper</b>
-    </summary>
-    &nbsp;&nbsp;&nbsp;&nbsp;<a href="http://www.naver.com">ACCESS TOKEN 발급신청</a><br>
-    &nbsp;&nbsp;&nbsp;&nbsp;<a href="http://www.naver.com">API References</a><br>
-<details open>
-    <summary>
-        <b>API Documentation</b>
-    </summary>
-    &nbsp;&nbsp;&nbsp;&nbsp;<a href="http://www.naver.com">Handler</a><br>
-    &nbsp;&nbsp;&nbsp;&nbsp;<a href="http://www.naver.com">NLP</a><br>
-    &nbsp;&nbsp;&nbsp;&nbsp;<a href="http://www.naver.com">Text Analysis</a><br>
-    &nbsp;&nbsp;&nbsp;&nbsp;<a href="http://www.naver.com">Visualization</a><br>
-    &nbsp;&nbsp;&nbsp;&nbsp;<a href="http://www.naver.com">Machine Learning</a><br>
-<details open>
-    <summary>
-        <b>OPEN API</b>
-    </summary>
-    &nbsp;&nbsp;&nbsp;&nbsp;<a href="http://www.naver.com">ACCESS TOKEN 발급신청</a><br>
-    &nbsp;&nbsp;&nbsp;&nbsp;<a href="http://www.naver.com">API References</a><br>
-<details open>
-    <summary>
-        <b>Tutorial</b>
-    </summary>
-    &nbsp;&nbsp;&nbsp;&nbsp;TBU<br>
-<details open>
-    <summary>
-        <b>Use Cases</b>
-    </summary>
-    &nbsp;&nbsp;&nbsp;&nbsp;<a href="http://www.naver.com">Journal</a><br>
-    &nbsp;&nbsp;&nbsp;&nbsp;<a href="http://www.naver.com">Project</a><br>
-    &nbsp;&nbsp;&nbsp;&nbsp;<a href="http://www.naver.com">Lecture & Seminar</a><br>
-<details open>
-    <summary>
-        <b>Appendix</b>
-    </summary>
-    &nbsp;&nbsp;&nbsp;&nbsp;<a href="http://www.naver.com">성능평가 결과</a><br>
-    &nbsp;&nbsp;&nbsp;&nbsp;<a href="http://www.naver.com">형태소 품사 태그표</a><br>
-    &nbsp;&nbsp;&nbsp;&nbsp;<a href="http://www.naver.com">개체명 태그표</a><br>
-    &nbsp;&nbsp;&nbsp;&nbsp;<a href="http://www.naver.com">Release history</a><br>
-    &nbsp;&nbsp;&nbsp;&nbsp;<a href="http://www.naver.com">Update History</a><br>
-</details>
-</details>
-</details>
-</details>
-</details>
-</details>
-</details>
-</details>
+◥&nbsp;&nbsp;**HOME**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [Notice](http://www.naver.com)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [What can you do with TEANAPS?](http://www.naver.com)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [Why TEANAPS?](http://www.naver.com)  
+
+◥&nbsp;&nbsp;**INSTALL GUIDE**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [Quick Start](http://www.naver.com)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [Requirements](http://www.naver.com)  
+
+◥&nbsp;&nbsp;**Web Scrapper**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [ACCESS TOKEN 발급신청](http://www.naver.com)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [What can you do with TEANAPS?](http://www.naver.com)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [Why TEANAPS?](http://www.naver.com)  
+
+◥&nbsp;&nbsp;**API Documentation**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [Handler](http://www.naver.com)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [NLP](http://www.naver.com)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [Text Analysis](http://www.naver.com)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [Visualization](http://www.naver.com)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [Machine Learning](http://www.naver.com)  
+
+◥&nbsp;&nbsp;**OPEN API**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [ACCESS TOKEN 발급신청](http://www.naver.com)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [API References](http://www.naver.com)   
+
+◥&nbsp;&nbsp;**Tutorial**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [TBU](http://www.naver.com)  
+
+◥&nbsp;&nbsp;**Use Cases**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [Journal](http://www.naver.com)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [Project](http://www.naver.com)   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [Lecture & Seminar](http://www.naver.com)
+
+◥&nbsp;&nbsp;**Appendix**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [성능평가 결과](http://www.naver.com)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [형태소 품사 태그표](http://www.naver.com)   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [개체명 태그표](http://www.naver.com)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [Release history](http://www.naver.com)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [Update History](http://www.naver.com)  
