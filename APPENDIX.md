@@ -190,3 +190,48 @@
 - KoBERT [(Link)](https://github.com/sktbrain/kobert)  
 - Pytorch-BERT-CRF-NER [(Link)](https://github.com/eagle705/pytorch-bert-crf-ner)  
 - Korean Sentence Splitter [(Link)](https://github.com/hyunwoongko/kss?fbclid=IwAR2G4Ym3OwQOeouTokpjTMXo49vpZGuF5mYS7GUsmTSpKehXvDrCqSj-Zhk#korean-sentence-splitter) 
+
+## Release history
+> 2021.08.14. `teanaps v0.9.610` 업데이트  
+> 2021.05.08. `teanaps v0.9.600` 업데이트  
+> 2021.04.11. `teanaps v0.9.500` 업데이트  
+> 2020.12.12. `teanaps v0.9.400` 업데이트  
+> 2020.12.12. `teanaps v0.9.300` 업데이트  
+> 2020.11.15. `teanaps v0.9.200` 업데이트  
+> 2020.11.07. `teanaps v0.9.100` 업데이트  
+> 2020.10.17. `teanaps v0.8.100` 업데이트  
+> 2020.08.22. `teanaps v0.7.200` 업데이트  
+> 2020.08.22. `teanaps v0.7.100` 업데이트  
+> 2020.02.29. `teanaps v0.6.100` 업데이트  
+> 2020.01.11. `teanaps v0.5.200` 업데이트  
+> 2020.01.04. `teanaps v0.5.100` 업데이트  
+> 2019.12.21. `teanaps v0.4.300` 업데이트  
+> 2019.12.07. `teanaps v0.4.200` 업데이트  
+> 2019.11.23. `teanaps v0.4.100` 업데이트  
+> 2019.11.09. `teanaps v0.3.300` 업데이트  
+> 2019.10.13. `teanaps v0.3.200` 업데이트  
+> 2019.09.22. `teanaps v0.3.100` 업데이트  
+> 2019.08.21. `teanaps v0.2.100` 업데이트  
+> 2019.07.12. `teanaps v0.1.100` 업데이트   
+
+## Update History
+> 2021.08.21. Wiki 업로드  
+> 2021.07.31. `Documentation` 업데이트  
+> 2021.07.10. `Documentation` 업데이트  
+> 2021.06.27. `Documentation` 업데이트  
+> 2021.06.12. `TEANAPS 소개자료`, `Documentation` 업데이트  
+> 2021.05.30. `Documentation` 업데이트  
+> 2021.05.23. `Documentation` 업데이트  
+> 2021.02.20. Install 스크립트 업데이트  
+> 2020.12.27. `Documentation` 업데이트  
+> 2020.10.10. `TEANAPS` API 서버 안정화 작업 및 업데이트  
+> 2020.05.02. `TEANAPS` API 서버 안정화 작업 및 업데이트  
+> 2020.03.07. `REST API` 문서 업데이트  
+> 2020.02.08. `Documentation` 업데이트  
+> 2020.02.02. `Documentation` 업데이트  
+> 2020.01.11. `Documentation` 업데이트  
+> 2020.01.04. `User Guide` 업로드  
+> 2019.11.09. `REST API` 문서 초안 업로드  
+> 2019.08.24. `install.ipynb` 업데이트  
+> 2019.08.21. `install.ipynb` 업로드  
+> 2019.06.12. 기본 구성 입력  
