@@ -25,8 +25,9 @@ Contents
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ Machine Learning (TBU)  
 
 ◥&nbsp;&nbsp;**OPEN API**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [ACCESS TOKEN 발급신청](https://github.com/fingeredman/teanaps/wiki/OPEN-API#teanaps-user-guide)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [API References](https://github.com/fingeredman/teanaps/wiki/OPEN-API#teanaps-open-api-list)   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [ACCESS TOKEN 발급](https://github.com/fingeredman/teanaps/wiki/OPEN-API#teanaps-open-api)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [API 리스트](https://github.com/fingeredman/teanaps/wiki/OPEN-API#teanaps-open-api-%EB%A6%AC%EC%8A%A4%ED%8A%B8)   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [API References](https://github.com/fingeredman/teanaps/wiki/OPEN-API#teanaps-open-api-references)   
 
 ◥&nbsp;&nbsp;**TUTORIAL**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ (TBU)  
