@@ -1,27 +1,4 @@
-# `TEANAPS` User Guide
-
----
-## Contents
-- Install `TEANAPS`
-- [API Documentation](./teanaps_user_guide-api_documentation-handler.md#teanaps-user-guide)
-  - [Handler](./teanaps_user_guide-api_documentation-handler.md#teanaps-user-guide)
-  - [NLP](./teanaps_user_guide-api_documentation-nlp.md#teanaps-user-guide)
-  - [Text Analysis](./teanaps_user_guide-api_documentation-text_analysis.md#teanaps-user-guide)
-  - [Visualization](./teanaps_user_guide-api_documentation-visualization.md#teanaps-user-guide)
-  - [Machine Learning](./teanaps_user_guide-api_documentation-machine-learning.md#teanaps-user-guide)
-- [`TEANAPS` OPEN API](./teanaps_user_guide-rest_api.md#teanaps-user-guide)
-- [Tutorial](./teanaps_user_guide-tutorial.md#teanaps-user-guide)
-- [Use Cases](./teanaps_user_guide-references_journal_project.md#teanaps-user-guide)
-- [Appendix](./teanaps_user_guide-appendix.md#teanaps-user-guide)
-
----
-# Install `TEANAPS`
-
----
-# Install `TEANAPS`
-
----
-# Install `TEANAPS`
+## Install `TEANAPS`
 
 ### Quick Start
 - `Google Colabotory` 환경에서 아래 코드를 실행하여 간단하게 `TEANAPS`를 설치하고 활용할 수 있습니다.
@@ -71,7 +48,3 @@
 - [Korean Sentence Splitter](https://github.com/hyunwoongko/kss?fbclid=IwAR2G4Ym3OwQOeouTokpjTMXo49vpZGuF5mYS7GUsmTSpKehXvDrCqSj-Zhk#korean-sentence-splitter) - *pip install kss*
 - [mecab](https://bitbucket.org/eunjeon/mecab-ko/src/master/) - *Install MeCab for [Mac/Linux](https://bitbucket.org/eunjeon/mecab-ko-dic/src/master/), or [Windows](https://cleancode-ws.tistory.com/97)*  
 	- Windows 운영체제 설치 시 현재 파이썬 버전이 3.8인 경우 *.whl 파일 다운로드 [(Link)](https://github.com/Pusnow/mecab-python-msvc/releases)
-
-<br><br>
----
-<center>ⓒ 2021. TEANAPS all rights reserved.</center>
