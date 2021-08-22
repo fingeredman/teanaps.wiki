@@ -1,6 +1,5 @@
-# `TEANAPS` API DOCUMENTATION
+# `TEANAPS` API Documentation
 
----
 ## Architecture
 
 ```python
