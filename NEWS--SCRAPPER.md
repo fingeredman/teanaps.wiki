@@ -61,14 +61,4 @@
 
 - 1~3번 과정 준비가 완료되면 전체 코드를 실행합니다. [[수집 데이터 정보(Excel)](https://github.com/fingeredman/teanaps-web-scrapper/raw/main/news_scrapper/sample_data/scrapping_data_desc.xlsx)]
 
-  > ![scrapping_sample](./sample_data/scrapping_sample.gif)
-
----
-## Release history
-> 2021.06.06. `teanaps-news-scrapper v1.0.1` 업데이트   
-> 2021.05.30. `teanaps-news-scrapper v1.0.0` 업데이트   
-
----
-## Update History
-> 2021.06.06. `User Guide` 업데이트  
-> 2021.05.30. 기본 구성 입력  
+  > ![scrapping_sample](https://github.com/fingeredman/teanaps-web-scrapper/blob/main/news_scrapper/sample_data/scrapping_sample.gif)
