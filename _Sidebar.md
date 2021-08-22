@@ -33,7 +33,7 @@ Contents
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ (TBU)  
 
 ◥&nbsp;&nbsp;**USE CASES**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [Journal](https://github.com/fingeredman/teanaps/wiki/USE-CASES#teanaps-user-guide)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [Journal](https://github.com/fingeredman/teanaps/wiki/USE-CASES#teanaps-use-cases)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [Project](https://github.com/fingeredman/teanaps/wiki/USE-CASES#project)   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [Lecture & Seminar](https://github.com/fingeredman/teanaps/wiki/USE-CASES#lecture--seminar)
 
