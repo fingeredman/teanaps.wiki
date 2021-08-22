@@ -1,20 +1,18 @@
-> [**Home**](https://www.naver.com)  
-
-> [**Install Guide**](https://www.naver.com)  
-
-> [**Web Scrapper**](https://www.naver.com)  
-
-> **API Documentation**  
-  > * [handler](https://www.naver.com)  
-  > * [NLP](https://www.naver.com)  
-  > * [Text Analysis](https://www.naver.com)  
-  > * [Visualization](https://www.naver.com)  
-  > * [Machine Learning](https://www.naver.com)  
-
-> [**OPEN API**](https://www.naver.com)  
-
-> [**Tutorial**](https://www.naver.com)  
-
-> [**Use Cases**](https://www.naver.com)  
-
-> [**Appendix**](https://www.naver.com)  
+&nbsp;&nbsp;&nbsp;&nbsp;<b><a href="http://www.naver.com">Text Analysis</a></b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;<b><a href="http://www.naver.com">Text Analysis</a></b><br>
+<details>
+    <summary>
+        <b>API Documentation</b>
+    </summary>
+    &nbsp;&nbsp;&nbsp;&nbsp;<a href="http://www.naver.com">handler</a><br>
+    &nbsp;&nbsp;&nbsp;&nbsp;<a href="http://www.naver.com">NLP</a><br>
+    &nbsp;&nbsp;&nbsp;&nbsp;<a href="http://www.naver.com">Text Analysis</a><br>
+</details>
+<details>
+    <summary>
+        <b>API Documentation</b>
+    </summary>
+    &nbsp;&nbsp;&nbsp;&nbsp;<a href="http://www.naver.com">handler</a><br>
+    &nbsp;&nbsp;&nbsp;&nbsp;<a href="http://www.naver.com">NLP</a><br>
+    &nbsp;&nbsp;&nbsp;&nbsp;<a href="http://www.naver.com">Text Analysis</a><br>
+</details>
