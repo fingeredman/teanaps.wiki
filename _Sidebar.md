@@ -10,7 +10,7 @@ Contents
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [Requirements](https://github.com/fingeredman/teanaps/wiki/INSTALL-GUIDE#requirements)  
 
 ◥&nbsp;&nbsp;**WEB SCRAPPER**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [Movie Review Scrapper](https://github.com/fingeredman/teanaps/wiki/MOVIE-COMMENT-SCRAPPER#teanaps-movie-comment-scrapper)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [Movie Review Scrapper](https://github.com/fingeredman/teanaps/wiki/MOVIE-REVIEW-SCRAPPER#teanaps-movie-review-scrapper)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [News Article Scrapper](https://github.com/fingeredman/teanaps/wiki/NEWS--SCRAPPER#teanaps-news-article-scrapper)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [AppStore Review Scrapper](https://github.com/fingeredman/teanaps/wiki/APPSTORE-REVIEW-SCRAPPER#teanaps-appstore-review-scrapper)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [PlayStore Review Scrapper](https://github.com/fingeredman/teanaps/wiki/PLAYSTORE--REVIEW-SCRAPPER#teanaps-playstore-review-scrapper)  
