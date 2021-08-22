@@ -12,7 +12,7 @@
 > tfidf = TfidfCalculator()
 > ```
 
-- `teanaps.text_analysis.TfidfCalculator.calculation_tfidf(document_list)` [[Top]](#teanaps-architecture)
+- `teanaps.text_analysis.TfidfCalculator.calculation_tfidf(document_list)` [[Top]](https://github.com/fingeredman/teanaps/wiki/TEXT-ANALYSIS#teanaps-api-documentation)
   - 문서에서 단어의 TF-IDF 값을 계산합니다.
   - Parameters
     - *document_list (list) : 형태소 단위로 분리된 단어로 표현된 문서를 포함하는 리스트.*
@@ -33,7 +33,7 @@
     > tfidf.calculation_tfidf(tokenized_sentence_list)
     > ```
 
-- `teanaps.text_analysis.TfidfCalculator.get_tf_matrix()` [[Top]](#teanaps-architecture)
+- `teanaps.text_analysis.TfidfCalculator.get_tf_matrix()` [[Top]](https://github.com/fingeredman/teanaps/wiki/TEXT-ANALYSIS#teanaps-api-documentation)
   - 문서별 단어의 TF (Term Frequency) 값이 저장된 DataFrame을 반환합니다.
   - Parameters
     - *None*
@@ -52,7 +52,7 @@
     > pandas.core.frame.DataFrame
     > ```
 
-- `teanaps.text_analysis.TfidfCalculator.get_tf_vector(sentence)` [[Top]](#teanaps-architecture)
+- `teanaps.text_analysis.TfidfCalculator.get_tf_vector(sentence)` [[Top]](https://github.com/fingeredman/teanaps/wiki/TEXT-ANALYSIS#teanaps-api-documentation)
   - 형태소 단위로 분리된 문장을 TF (Term Frequency) 값으로 구성된 벡터 리스트로 반환합니다.
   - Parameters
     - *sentence (str) : 한국어 또는 영어로 구성된 문장. 최대 128자.*
@@ -72,7 +72,7 @@
     > [0, 0, 1, 0, 0, 0, 0, 0, 0, ...]
     > ```
 
-- `teanaps.text_analysis.TfidfCalculator.get_tfidf_matrix()` [[Top]](#teanaps-architecture)
+- `teanaps.text_analysis.TfidfCalculator.get_tfidf_matrix()` [[Top]](https://github.com/fingeredman/teanaps/wiki/TEXT-ANALYSIS#teanaps-api-documentation)
   - 문서별 단어의 TF-IDF 값이 저장된 DataFrame을 반환합니다.
   - Parameters
     - *None*
@@ -91,7 +91,7 @@
     > pandas.core.frame.DataFrame
     > ```
 
-- `teanaps.text_analysis.TfidfCalculator.get_tfidf_vector(sentence)` [[Top]](#teanaps-architecture)
+- `teanaps.text_analysis.TfidfCalculator.get_tfidf_vector(sentence)` [[Top]](https://github.com/fingeredman/teanaps/wiki/TEXT-ANALYSIS#teanaps-api-documentation)
   - 형태소 단위로 분리된 문장을 TF-IDF 값으로 구성된 벡터 리스트로 반환합니다.
   - Parameters
     - *sentence (str) : 한국어 또는 영어로 구성된 문장. 최대 128자.*
@@ -111,7 +111,7 @@
     > [0., 0., 0.45665731, 0., 0., ...]
     > ```
 
-- `teanaps.text_analysis.TfidfCalculator.get_tf_dict()` [[Top]](#teanaps-architecture)
+- `teanaps.text_analysis.TfidfCalculator.get_tf_dict()` [[Top]](https://github.com/fingeredman/teanaps/wiki/TEXT-ANALYSIS#teanaps-api-documentation)
   - 전체 문서에서 단어의 TF 값이 저장된 딕셔너리를 반환합니다.
   - Parameters
     - *None*
@@ -137,7 +137,7 @@
     > }
     > ```
 
-- `teanaps.text_analysis.TfidfCalculator.get_tf_list()` [[Top]](#teanaps-architecture)
+- `teanaps.text_analysis.TfidfCalculator.get_tf_list()` [[Top]](https://github.com/fingeredman/teanaps/wiki/TEXT-ANALYSIS#teanaps-api-documentation)
   - 전체 문서에서 단어의 TF 값이 저장된 리스트를 반환합니다.
   - Parameters
     - *None*
@@ -163,7 +163,7 @@
     > ]
     > ```
 
-- `teanaps.text_analysis.TfidfCalculator.get_tfidf_dict()` [[Top]](#teanaps-architecture)
+- `teanaps.text_analysis.TfidfCalculator.get_tfidf_dict()` [[Top]](https://github.com/fingeredman/teanaps/wiki/TEXT-ANALYSIS#teanaps-api-documentation)
   - 전체 문서에서 단어의 TF-IDF 값이 저장된 딕셔너리를 반환합니다.
   - Parameters
     - *None*
@@ -189,7 +189,7 @@
     > }
     > ```
 
-- `teanaps.text_analysis.TfidfCalculator.get_tfidf_list()` [[Top]](#teanaps-architecture)
+- `teanaps.text_analysis.TfidfCalculator.get_tfidf_list()` [[Top]](https://github.com/fingeredman/teanaps/wiki/TEXT-ANALYSIS#teanaps-api-documentation)
   - 전체 문서에서 단어의 TF-IDF 값이 저장된 리스트를 반환합니다.
   - Parameters
     - *None*
@@ -215,7 +215,7 @@
     > ]
     > ```
 
-- `teanaps.text_analysis.TfidfCalculator.get_word_list()` [[Top]](#teanaps-architecture)
+- `teanaps.text_analysis.TfidfCalculator.get_word_list()` [[Top]](https://github.com/fingeredman/teanaps/wiki/TEXT-ANALYSIS#teanaps-api-documentation)
   - 전체 문서에 포함된 단어 리스트를 반환합니다.
   - Parameters
     - *None*
@@ -241,7 +241,7 @@
     > ]
     > ```
 
-- `teanaps.text_analysis.TfidfCalculator.draw_tfidf(max_words=100)` [[Top]](#teanaps-architecture)
+- `teanaps.text_analysis.TfidfCalculator.draw_tfidf(max_words=100)` [[Top]](https://github.com/fingeredman/teanaps/wiki/TEXT-ANALYSIS#teanaps-api-documentation)
   - 전체 문서에서 단어의 TF, TF-IDF 값을 표현한 그래프를 반환합니다.
   - Parameters
     - *max_words (int) : TF, TF-IDF 값을 표현할 단어 개수 (TF-IDF 상위 기준).*
@@ -255,9 +255,9 @@
     > tfidf.draw_tfidf(100)
     > ```
     > Output (in Jupyter Notebook) :
-    > ![tfidf_histogram](../../data/sample_image/tfidf_histogram.png)
+    > ![tfidf_histogram](https://github.com/fingeredman/teanaps/blob/master/data/sample_image/tfidf_histogram.png)
 
-- `teanaps.text_analysis.TfidfCalculator.get_wordcloud(weight_dict)` [[Top]](#teanaps-architecture)
+- `teanaps.text_analysis.TfidfCalculator.get_wordcloud(weight_dict)` [[Top]](https://github.com/fingeredman/teanaps/wiki/TEXT-ANALYSIS#teanaps-api-documentation)
   - 단어의 TF, TF-IDF 값을 표현한 워드클라우드를 반환합니다.
   - Parameters
     - *weight_dict (dict) : TF, TF-IDF 값을 저장한 딕셔너리. `teanaps.text_analysis.TfidfCalculator.get_tf_dict()`, `teanaps.text_analysis.TfidfCalculator.get_tfidf_dict()` 참고.*
@@ -273,7 +273,7 @@
     > tfidf.get_wordcloud(result)
     > ```
     > Output (in Jupyter Notebook) :
-    > ![tfidf_wordcloud](../../data/sample_image/tfidf_wordcloud.png)
+    > ![tfidf_wordcloud](https://github.com/fingeredman/teanaps/blob/master/data/sample_image/tfidf_wordcloud.png)
 
 ##### 3.2. `teanaps.text_analysis.DocumentClustering`
 
@@ -284,7 +284,7 @@
 > dc = DocumentClustering()
 > ```
 
-- `teanaps.text_analysis.DocumentClustering.clustering(alg, document_list, num_cluters=3, max_iterations=300, eps=0.5, min_samples=5)` [[Top]](#teanaps-architecture)
+- `teanaps.text_analysis.DocumentClustering.clustering(alg, document_list, num_cluters=3, max_iterations=300, eps=0.5, min_samples=5)` [[Top]](https://github.com/fingeredman/teanaps/wiki/TEXT-ANALYSIS#teanaps-api-documentation)
   - 문서를 군집화하여 그 결과를 반환합니다.
   - Parameters
     - *alg (str) : 클러스터링 알고리즘. {"kmeans", "dbscan", "hdbscan"} 중 하나.*
@@ -330,7 +330,7 @@
     >  'predict_list': array([-1, -1, 0, 0, 0, 0, 0, 0, 0, 0, 0, -1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, -1, 1, 1, 1, 1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, -1, -1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2], dtype=int32)}
     > ```
 
-- `teanaps.text_analysis.DocumentClustering.kmeans_inertia_transition(document_list, max_cluters, max_iterations)` [[Top]](#teanaps-architecture)
+- `teanaps.text_analysis.DocumentClustering.kmeans_inertia_transition(document_list, max_cluters, max_iterations)` [[Top]](https://github.com/fingeredman/teanaps/wiki/TEXT-ANALYSIS#teanaps-api-documentation)
   - K-MEANS 알고리즘의 군집 개수를 변경하며 문서를 군집화하고 각각의 Inertial 값을 반환합니다.
   - Parameters
     - *document_list (list) : 형태소 단위로 분리된 단어로 표현된 문서를 포함하는 리스트.*
@@ -350,7 +350,7 @@
     > [85.29314909321171, 73.22892942068657, 64.11752014008104, 60.672117244161946, 57.24561408281322, 55.125181445741525, 53.74440369290694, 52.262356865901175, 50.26148838373041, 48.480517037436805]
     > ```
 
-- `teanaps.text_analysis.DocumentClustering.get_kmeans_inertia_transition_graph(inertia_list)` [[Top]](#teanaps-architecture)
+- `teanaps.text_analysis.DocumentClustering.get_kmeans_inertia_transition_graph(inertia_list)` [[Top]](https://github.com/fingeredman/teanaps/wiki/TEXT-ANALYSIS#teanaps-api-documentation)
   - 각각의 Inertial 값을 표현한 그래프를 반환합니다.
   - Parameters
     - *inertia_list (list) : Inertial 값이 포함된 리스트.*
@@ -364,9 +364,9 @@
     > dc.get_kmeans_inertia_transition_graph(inertia_list)
     > ```
     > Output (in Jupyter Notebook) :
-    > ![clustering_inertia_line_graph](../../data/sample_image/clustering_inertia_line_graph.png)
+    > ![clustering_inertia_line_graph](https://github.com/fingeredman/teanaps/blob/master/data/sample_image/clustering_inertia_line_graph.png)
 
-- `teanaps.text_analysis.DocumentClustering.get_tfidf_tsne(document_list, predict_list, df_article)` [[Top]](#teanaps-architecture)
+- `teanaps.text_analysis.DocumentClustering.get_tfidf_tsne(document_list, predict_list, df_article)` [[Top]](https://github.com/fingeredman/teanaps/wiki/TEXT-ANALYSIS#teanaps-api-documentation)
   - 각 문서의 레이블과 군집, 그리고 문서를 TF-IDF 임베딩하여 차원축소한 2차원 좌표를 포함하는 DataFrame을 반환합니다.
   - Parameters
     - *document_list (str) : 형태소 단위로 분리된 단어로 표현된 문서를 포함하는 리스트.*
@@ -391,7 +391,7 @@
     > pandas.core.frame.DataFrame
     > ```
 
-- `teanaps.text_analysis.DocumentClustering.get_cluster_graph(df_tfidf_tsne, label_type)` [[Top]](#teanaps-architecture)
+- `teanaps.text_analysis.DocumentClustering.get_cluster_graph(df_tfidf_tsne, label_type)` [[Top]](https://github.com/fingeredman/teanaps/wiki/TEXT-ANALYSIS#teanaps-api-documentation)
   - 군집화 결과를 2차원으로 표현한 그래프를 반환합니다.
   - Parameters
     - *df_tfidf_tsne (DataFrame) : 각 문서의 레이블과 군집, 그리고 문서를 TF-IDF 임베딩하여 차원축소한 2차원 좌표를 포함하는 DataFrame.*
@@ -405,16 +405,16 @@
     > dc. get_cluster_graph(df_result, "predict")
     > ```
     > Output (in Jupyter Notebook) :
-    > ![clustering_predict_scatter](../../data/sample_image/clustering_predict_scatter.png)
+    > ![clustering_predict_scatter](https://github.com/fingeredman/teanaps/blob/master/data/sample_image/clustering_predict_scatter.png)
 
     > Python Code (in Jupyter Notebook) :
     > ```python
     > dc. get_cluster_graph(df_result, "label")
     > ```
     > Output (in Jupyter Notebook) :
-    > ![clustering_label_scatter](../../data/sample_image/clustering_label_scatter.png)
+    > ![clustering_label_scatter](https://github.com/fingeredman/teanaps/blob/master/data/sample_image/clustering_label_scatter.png)
 
-- `teanaps.text_analysis.DocumentClustering.get_silhouette_score2(document_list, df_result)` [[Top]](#teanaps-architecture)
+- `teanaps.text_analysis.DocumentClustering.get_silhouette_score2(document_list, df_result)` [[Top]](https://github.com/fingeredman/teanaps/wiki/TEXT-ANALYSIS#teanaps-api-documentation)
   - 군집화 결과에 대한 실루엣 스코어를 계산하고 그 결과를 반환합니다.
   - Parameters
     - *document_list (list) : 형태소 단위로 분리된 단어로 표현된 문서를 포함하는 리스트.*
@@ -433,7 +433,7 @@
     > 0.1772473694643886
     > ```
 
-- `teanaps.text_analysis.DocumentClustering.get_silhouette_graph2(document_list, df_result)` [[Top]](#teanaps-architecture)
+- `teanaps.text_analysis.DocumentClustering.get_silhouette_graph2(document_list, df_result)` [[Top]](https://github.com/fingeredman/teanaps/wiki/TEXT-ANALYSIS#teanaps-api-documentation)
   - 군집화 결과에 대한 실루엣 그래프를 반환합니다.
   - Parameters
     - *document_list (str) : 형태소 단위로 분리된 단어로 표현된 문서를 포함하는 리스트.*
@@ -448,9 +448,9 @@
     > dc.get_silhouette_graph2(tokenized_sentence_list, df_result)
     > ```
     > Output (in Jupyter Notebook) :
-    > ![clustering_silhouette_graph](../../data/sample_image/clustering_silhouette_graph.png)
+    > ![clustering_silhouette_graph](https://github.com/fingeredman/teanaps/blob/master/data/sample_image/clustering_silhouette_graph.png)
 
-- `teanaps.text_analysis.DocumentClustering.get_pair_wize_matrix(document_list)` [[Top]](#teanaps-architecture)
+- `teanaps.text_analysis.DocumentClustering.get_pair_wize_matrix(document_list)` [[Top]](https://github.com/fingeredman/teanaps/wiki/TEXT-ANALYSIS#teanaps-api-documentation)
   - 각 문서간의 유사도를 매트릭스로 표현한 그래프를 반환합니다.
   - Parameters
     - *document_list (str) : 형태소 단위로 분리된 단어로 표현된 문서를 포함하는 리스트.*
@@ -463,7 +463,7 @@
     > dc.get_pair_wize_matrix(tokenized_sentence_list)
     > ```
     > Output (in Jupyter Notebook) :
-    > ![clustering_pair_wize_matrix](../../data/sample_image/clustering_pair_wize_matrix.png)
+    > ![clustering_pair_wize_matrix](https://github.com/fingeredman/teanaps/blob/master/data/sample_image/clustering_pair_wize_matrix.png)
 
 ##### 3.3. `teanaps.text_analysis.TopicClustering`
 
@@ -474,7 +474,7 @@
 > tc = TopicClustering()
 > ```
 
-- `teanaps.text_analysis.TopicClustering.topic_modeling(modeling_type, document_list, topic_count, keyword_count)` [[Top]](#teanaps-architecture)
+- `teanaps.text_analysis.TopicClustering.topic_modeling(modeling_type, document_list, topic_count, keyword_count)` [[Top]](https://github.com/fingeredman/teanaps/wiki/TEXT-ANALYSIS#teanaps-api-documentation)
   - 문서에서 N개의 주제에 대해 각 군집별 키워드를 군집화하고 그 결과를 반환합니다.
   - Parameters
     - *modeling_type (str) : 주제 군집화 알고리즘 유형. {"lsa", "lda", "hdp"} 중 하나.*
@@ -513,7 +513,7 @@
     > ]
     > ```
 
-- `teanaps.text_analysis.TopicClustering.get_model_validation_result()` [[Top]](#teanaps-architecture)
+- `teanaps.text_analysis.TopicClustering.get_model_validation_result()` [[Top]](https://github.com/fingeredman/teanaps/wiki/TEXT-ANALYSIS#teanaps-api-documentation)
   - 주제 군집화 결과에 대해 Perplexity, Coherence 값을 계산하고 그 결과를 반환합니다.
   - Parameters
     - *None*
@@ -534,7 +534,7 @@
     > 0.5127122691849578
     > ```
 
-- `teanaps.text_analysis.TopicClustering.get_model()` [[Top]](#teanaps-architecture)
+- `teanaps.text_analysis.TopicClustering.get_model()` [[Top]](https://github.com/fingeredman/teanaps/wiki/TEXT-ANALYSIS#teanaps-api-documentation)
   - 주제 군집화 결과 생성된 모델을 반환합니다.
   - Parameters
     - *None*
@@ -548,7 +548,7 @@
     > model = tc.get_model()
     > ```
 
-- `teanaps.text_analysis.TopicClustering.display_model_resul(model)` [[Top]](#teanaps-architecture)
+- `teanaps.text_analysis.TopicClustering.display_model_resul(model)` [[Top]](https://github.com/fingeredman/teanaps/wiki/TEXT-ANALYSIS#teanaps-api-documentation)
   - 주제 군집화 결과를 시각화하여 표현합니다.
   - Parameters
     - * model (model) : 형태소 단위로 분리된 단어로 표현된 문서를 포함하는 리스트.*
@@ -563,9 +563,9 @@
     > tc.display_model_result(model)
     > ```
     > Output (in Jupyter Notebook) :
-    > ![topic_clustering_lda_vis](../../data/sample_image/topic_clustering_lda_vis.png)
+    > ![topic_clustering_lda_vis](https://github.com/fingeredman/teanaps/blob/master/data/sample_image/topic_clustering_lda_vis.png)
 
-- `teanaps.text_analysis.TopicClustering.get_topics_sentences(document_list)` [[Top]](#teanaps-architecture)
+- `teanaps.text_analysis.TopicClustering.get_topics_sentences(document_list)` [[Top]](https://github.com/fingeredman/teanaps/wiki/TEXT-ANALYSIS#teanaps-api-documentation)
   - 주제 군집화 결과에 대해 각 주제에 해당하는 문서를 찾아내고 그 결과를 반환합니다.
   - Parameters
     - *document_list (str) : 형태소 단위로 분리된 단어로 표현된 문서를 포함하는 리스트.*
@@ -584,7 +584,7 @@
     > pandas.core.frame.DataFrame
     > ```
 
-- `teanaps.text_analysis.TopicClustering.get_model_validation_graph(modeling_type, document_list, max_topic_count)` [[Top]](#teanaps-architecture)
+- `teanaps.text_analysis.TopicClustering.get_model_validation_graph(modeling_type, document_list, max_topic_count)` [[Top]](https://github.com/fingeredman/teanaps/wiki/TEXT-ANALYSIS#teanaps-api-documentation)
   - 주제의 개수별 주제 군집화 결과에 대해 Perplexity, Coherence 값을 계산하고 그 결과를 라인그래프로 표현합니다.
   - Parameters
     - *modeling_type (str) : 주제 군집화 알고리즘 유형. {"lsa", "lda", "hdp"} 중 하나.*
@@ -599,9 +599,9 @@
     > tc.get_model_validation_graph("lda", tokenized_sentence_list, 10)
     > ```
     > Output (in Jupyter Notebook) :
-    > ![topic_clustering_find_topic_count](../../data/sample_image/topic_clustering_find_topic_count.png)
+    > ![topic_clustering_find_topic_count](https://github.com/fingeredman/teanaps/blob/master/data/sample_image/topic_clustering_find_topic_count.png)
 
-- `teanaps.text_analysis.sequence_lda_topic_modeling(document_list, time_slice, topic_count)` [[Top]](#teanaps-architecture)
+- `teanaps.text_analysis.sequence_lda_topic_modeling(document_list, time_slice, topic_count)` [[Top]](https://github.com/fingeredman/teanaps/wiki/TEXT-ANALYSIS#teanaps-api-documentation)
   - 문서에서 N개의 주제에 대해 각 군집의 기간별 변화 추이를 계산하고 그 결과를 반환합니다.
   - Parameters
     - *document_list (list) : 형태소 단위로 분리된 단어로 표현된 문서를 포함하는 리스트.*
@@ -634,7 +634,7 @@
     > ]
     > ```
 
-- `teanaps.text_analysis.get_sequence_topic_graph()` [[Top]](#teanaps-architecture)
+- `teanaps.text_analysis.get_sequence_topic_graph()` [[Top]](https://github.com/fingeredman/teanaps/wiki/TEXT-ANALYSIS#teanaps-api-documentation)
   - 문서에서 N개의 주제에 대해 각 군집의 기간별 변화 추이를 계산하고 이를 그래프로 표현합니다.
   - Parameters
     - *None*
@@ -647,7 +647,7 @@
     > tc.get_sequence_topic_graph()
     > ```
     > Output (in Jupyter Notebook) :
-    > ![topic_clustering_topic_trend](../../data/sample_image/topic_clustering_topic_trend.png)
+    > ![topic_clustering_topic_trend](https://github.com/fingeredman/teanaps/blob/master/data/sample_image/topic_clustering_topic_trend.png)
 
 ##### 3.4. `teanaps.text_analysis.CoWordCalculator`
 
@@ -658,7 +658,7 @@
 > co = CoWordCalculator()
 > ```
 
-- `teanaps.text_analysis.CoWordCalculator.calculation_co_matrix(document_list, node_list=[])` [[Top]](#teanaps-architecture)
+- `teanaps.text_analysis.CoWordCalculator.calculation_co_matrix(document_list, node_list=[])` [[Top]](https://github.com/fingeredman/teanaps/wiki/TEXT-ANALYSIS#teanaps-api-documentation)
   - 문서에 포함된 단어의 동시출현빈도를 계산합니다.
   - Parameters
     - *document_list (list) : 형태소 단위로 분리된 단어로 표현된 문서를 포함하는 리스트.*
@@ -673,7 +673,7 @@
     > co.calculation_co_matrix(tokenized_sentence_list, node_list=node_list)
     > ```
 
-- `teanaps.text_analysis.CoWordCalculator.get_edge_list()` [[Top]](#teanaps-architecture)
+- `teanaps.text_analysis.CoWordCalculator.get_edge_list()` [[Top]](https://github.com/fingeredman/teanaps/wiki/TEXT-ANALYSIS#teanaps-api-documentation)
   - 문서에 포함된 단어의 동시출현 순서쌍과 출현빈도를 반환합니다.
   - Parameters
     - *None*
@@ -704,7 +704,7 @@
     > ]
     > ```
 
-- `teanaps.text_analysis.CoWordCalculator.get_node_list()` [[Top]](#teanaps-architecture)
+- `teanaps.text_analysis.CoWordCalculator.get_node_list()` [[Top]](https://github.com/fingeredman/teanaps/wiki/TEXT-ANALYSIS#teanaps-api-documentation)
   - 동시출현빈도 계산에 포함된 모든 단어를 반환합니다.
   - Parameters
     - *None*
@@ -724,7 +724,7 @@
     > ['금리', '금융', '대출', '비트코인', '부동산', '은행', '코픽스', '자산', '시장', '신탁', '그림자', '투자', '거래', '정부', '상품', '신용', '리스크']
     > ```
 
-- `teanaps.text_analysis.CoWordCalculator.get_co_word(word)` [[Top]](#teanaps-architecture)
+- `teanaps.text_analysis.CoWordCalculator.get_co_word(word)` [[Top]](https://github.com/fingeredman/teanaps/wiki/TEXT-ANALYSIS#teanaps-api-documentation)
   - 특정 단어를 기준으로 다른 단어들과의 동시출현빈도를 반환합니다.
   - Parameters
     - *word (str) : 동시출현빈도를 계산할 때 기준이 되는 단어.*
@@ -751,7 +751,7 @@
     > ]
     > ```
 
-- `teanaps.text_analysis.CoWordCalculator.get_centrality(centrality_type)` [[Top]](#teanaps-architecture)
+- `teanaps.text_analysis.CoWordCalculator.get_centrality(centrality_type)` [[Top]](https://github.com/fingeredman/teanaps/wiki/TEXT-ANALYSIS#teanaps-api-documentation)
   - 단어의 동시출현 정보를 바탕으로 네트워크 중심성을 계산하고 그 결과를 반환합니다.
   - Parameters
     - *centrality_type (str) : 네트워크 중심성 유형. {"d_cent", "b_cent", "c_cent"} 중 하나.*
@@ -778,7 +778,7 @@
     > }
     > ```
 
-- `teanaps.text_analysis.CoWordCalculator.get_co_matrix_graph(max_count)` [[Top]](#teanaps-architecture)
+- `teanaps.text_analysis.CoWordCalculator.get_co_matrix_graph(max_count)` [[Top]](https://github.com/fingeredman/teanaps/wiki/TEXT-ANALYSIS#teanaps-api-documentation)
   - 단어의 동시출현빈도 상위 N개를 매트릭스 그래프로 표현합니다.
   - Parameters
     - *max_count (int) : 매트릭스 그래프로 표현할 단어의 개수.*
@@ -793,9 +793,9 @@
     > co.get_co_matrix_graph(max_count)
     > ```
     > Output (in Jupyter Notebook) :
-    > ![coword_matrix](../../data/sample_image/coword_matrix.png)
+    > ![coword_matrix](https://github.com/fingeredman/teanaps/blob/master/data/sample_image/coword_matrix.png)
 
-- `teanaps.text_analysis.CoWordCalculator.get_word_network_graph(centrality_dict)` [[Top]](#teanaps-architecture)
+- `teanaps.text_analysis.CoWordCalculator.get_word_network_graph(centrality_dict)` [[Top]](https://github.com/fingeredman/teanaps/wiki/TEXT-ANALYSIS#teanaps-api-documentation)
   - 단어의 동시출현 관계를 네트워크 그래프로 표현합니다.
   - Parameters
     - *centrality_dict (dict) : 단어와 단어의 중심성을 포함하는 딕셔너리. `teanaps.text_analysis.CoWordCalculator.get_centrality`참고.*
@@ -810,7 +810,7 @@
     > co.get_co_matrix_graph(100)
     > ```
     > Output (in Jupyter Notebook) :
-    > ![coword_network](../../data/sample_image/coword_network.png)
+    > ![coword_network](https://github.com/fingeredman/teanaps/blob/master/data/sample_image/coword_network.png)
 
 ##### 3.5. `teanaps.text_analysis.SentimentAnalysis`
 
@@ -824,7 +824,7 @@
 > Notes :  
 > - 모델과 KoBERT 파일을 별도로 다운로드([모델](https://drive.google.com/file/d/11zkNQ0i9MUlqWVG_y7Ynrpt1yv5jabsx/view?usp=sharing)/[KoBERT](https://drive.google.com/file/d/11RBCiWkNblT26qAASvYTA4MmkwuE5gGe/view?usp=sharing))하여 파일 경로를 각각 `model_path`, `kobert_path` 변수에 포함해야합니다.
 
-- `teanaps.text_analysis.SentimentAnalysis.tag(sentence, neutral_th=0.5)` [[Top]](#teanaps-architecture)
+- `teanaps.text_analysis.SentimentAnalysis.tag(sentence, neutral_th=0.5)` [[Top]](https://github.com/fingeredman/teanaps/wiki/TEXT-ANALYSIS#teanaps-api-documentation)
   - 문장의 감성수준을 긍정 또는 부정으로 분류하고 그 결과를 반환합니다.
   - Parameters
     - *sentence (str) : 한국어 또는 영어로 구성된 문장. 최대 128자.*
@@ -855,7 +855,7 @@
     > ((0.8715, 0.1076), 'negative')
     > ```
 
-- `teanaps.text_analysis.SentimentAnalysis.get_weight(sentence)` [[Top]](#teanaps-architecture)
+- `teanaps.text_analysis.SentimentAnalysis.get_weight(sentence)` [[Top]](https://github.com/fingeredman/teanaps/wiki/TEXT-ANALYSIS#teanaps-api-documentation)
   - 감성수준 분류에 참조된 각 각 형태소별 가중치를 하이라이트한 형태의 문장 그래프로 출력합니다.
   - Parameters
     - *sentence (str) : 한국어 또는 영어로 구성된 문장. 최대 128자.*
@@ -890,7 +890,7 @@
     > [0, 0.020344315, 0.024879746, 0.02612342, 0.03615231, 0.048542265, 0.06707654, 0.0936653, 0.07649707, 0, 0.08189902, 0.08962273, 0, 0.07841993]
     > ```
 
-- `teanaps.text_analysis.SentimentAnalysis.draw_weight(sentence)` [[Top]](#teanaps-architecture)
+- `teanaps.text_analysis.SentimentAnalysis.draw_weight(sentence)` [[Top]](https://github.com/fingeredman/teanaps/wiki/TEXT-ANALYSIS#teanaps-api-documentation)
   - 감성수준 분류에 참조된 각 각 형태소별 가중치를 히스토그램으로 출력합니다.
   - Parameters
     - *sentence (str) : 한국어 또는 영어로 구성된 문장. 최대 128자.*
@@ -904,7 +904,7 @@
     > senti.draw_weight(sentence)
     > ```
     > Output (in Jupyter Notebook) :
-    > ![sentiment_pos_histogram](../../data/sample_image/sentiment_pos_histogram.png)
+    > ![sentiment_pos_histogram](https://github.com/fingeredman/teanaps/blob/master/data/sample_image/sentiment_pos_histogram.png)
 
     > Python Code (in Jupyter Notebook) :
     > ```python
@@ -912,9 +912,9 @@
     > senti.draw_weight(sentence)
     > ```
     > Output (in Jupyter Notebook) :
-    > ![sentiment_neg_histogram](../../data/sample_image/sentiment_neg_histogram.png)
+    > ![sentiment_neg_histogram](https://github.com/fingeredman/teanaps/blob/master/data/sample_image/sentiment_neg_histogram.png)
 
-- `teanaps.text_analysis.SentimentAnalysis.draw_sentence_weight(sentence)` [[Top]](#teanaps-architecture)
+- `teanaps.text_analysis.SentimentAnalysis.draw_sentence_weight(sentence)` [[Top]](https://github.com/fingeredman/teanaps/wiki/TEXT-ANALYSIS#teanaps-api-documentation)
   - 감성수준 분류에 참조된 각 각 형태소별 가중치를 하이라이트한 형태의 문장 그래프로 출력합니다.
   - Parameters
     - *sentence (str) : 한국어 또는 영어로 구성된 문장. 최대 128자.*
@@ -928,7 +928,7 @@
     > senti.draw_sentence_weight(sentence)
     > ```
     > Output (in Jupyter Notebook) :
-    > ![sentiment_weight_pos](../../data/sample_image/sentiment_weight_pos.png)
+    > ![sentiment_weight_pos](https://github.com/fingeredman/teanaps/blob/master/data/sample_image/sentiment_weight_pos.png)
 
     > Python Code (in Jupyter Notebook) :
     > ```python
@@ -936,9 +936,9 @@
     > senti.draw_sentence_weight(sentence)
     > ```
     > Output (in Jupyter Notebook) :
-    > ![sentiment_weight_neg](../../data/sample_image/sentiment_weight_neg.png)
+    > ![sentiment_weight_neg](https://github.com/fingeredman/teanaps/blob/master/data/sample_image/sentiment_weight_neg.png)
 
-- `teanaps.text_analysis.SentimentAnalysis.get_sentiment_parse(sentence, neutral_th=0.3, , tagger="mecab", model_path="/model")` [[Top]](#teanaps-architecture)
+- `teanaps.text_analysis.SentimentAnalysis.get_sentiment_parse(sentence, neutral_th=0.3, , tagger="mecab", model_path="/model")` [[Top]](https://github.com/fingeredman/teanaps/wiki/TEXT-ANALYSIS#teanaps-api-documentation)
   - 문장의 각 어절에 대한 감성수준을 긍정 또는 부정으로 분류하고 그 가중치를 반환합니다.
   - Parameters
     - *sentence (str) : 한국어 또는 영어로 구성된 문장. 최대 128자.*
@@ -966,7 +966,7 @@
     > [0, 0, 0, 0, -0.2424436, -0.20117857, -0.16506892, -0.16892226, -0.27025366, -0.16876356, -0.33119142, 0, 0, 0.15942541, 0.13346915, 0.11855107, 0.15605149, 0, 0.11754697]
     > ```
 
-- `teanaps.text_analysis.SentimentAnalysis.draw_sentiment_parse(token_list, weight_list)` [[Top]](#teanaps-architecture)
+- `teanaps.text_analysis.SentimentAnalysis.draw_sentiment_parse(token_list, weight_list)` [[Top]](https://github.com/fingeredman/teanaps/wiki/TEXT-ANALYSIS#teanaps-api-documentation)
   - 문장의 각 어절에 대한 감성분석 결과를 하이라이트한 형태의 문장 그래프로 출력합니다.
   - Parameters
     - *token_list (list) : 문장의 각 형태소를 포함하는 리스트. `teanaps.text_analysis.SentimentAnalysis.get_sentiment_parse`참고.*
@@ -983,7 +983,7 @@
     > senti.draw_sentiment_parse(token_list, weight_list)
     > ```
     > Output (in Jupyter Notebook) :
-    > ![sentiment_parse](../../data/sample_image/sentiment_parse.png)
+    > ![sentiment_parse](https://github.com/fingeredman/teanaps/blob/master/data/sample_image/sentiment_parse.png)
 
 ##### 3.6. `teanaps.text_analysis.DocumentSummarizer`
 
@@ -994,7 +994,7 @@
 > ds = DocumentSummarizer()
 > ```
 
-- `teanaps.text_analysis.DocumentSummarizer.set_document(document_path)` [[Top]](#teanaps-architecture)
+- `teanaps.text_analysis.DocumentSummarizer.set_document(document_path)` [[Top]](https://github.com/fingeredman/teanaps/wiki/TEXT-ANALYSIS#teanaps-api-documentation)
   - 요약할 문서를 불러옵니다.
   - Parameters
     - *document_path (str) : 요약할 문서가 저장된 텍스트 파일(.txt) 경로.*
@@ -1008,7 +1008,7 @@
     > ds.set_document(document_path)
     > ```
 
-- `teanaps.text_analysis.DocumentSummarizer.summarize(type, max_sentence)` [[Top]](#teanaps-architecture)
+- `teanaps.text_analysis.DocumentSummarizer.summarize(type, max_sentence)` [[Top]](https://github.com/fingeredman/teanaps/wiki/TEXT-ANALYSIS#teanaps-api-documentation)
   - 감성수준 분류에 참조된 각 각 형태소별 가중치를 하이라이트한 형태의 문장 그래프로 출력합니다.
   - Parameters
     - *type (str) : 텍스트 요약 알고리즘 유형. {"textrank", "lsa"} 중 하나.*
@@ -1063,7 +1063,7 @@
 > - 모델 파일을 별도로 [다운로드](https://drive.google.com/file/d/1uqiT7S8AnUbcKYTlrVflaRBurhffEG3f/view?usp=sharing)하여 파일 경로를 `model_path` 변수에 포함해야합니다.
 > - import시 최초 1회 경고메시지 (Warnning)가 출력될 수 있습니다. 무시하셔도 좋습니다.
 
-- `teanaps.text_analysis.KeywordExtractor.parse(sentence, max_keyword=5)` [[Top]](#teanaps-architecture)
+- `teanaps.text_analysis.KeywordExtractor.parse(sentence, max_keyword=5)` [[Top]](https://github.com/fingeredman/teanaps/wiki/TEXT-ANALYSIS#teanaps-api-documentation)
   - 문장에서 핵심 키워드를 구분하고 그 가중치를 반환합니다.
   - Parameters
     - *sentence (str) : 한국어 또는 영어로 구성된 문장. 최대 128자.*
