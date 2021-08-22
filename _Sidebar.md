@@ -1,43 +1,44 @@
 Contents
 ---
 ◥&nbsp;&nbsp;**HOME**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [Notice](http://www.naver.com)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [What can you do with TEANAPS?](http://www.naver.com)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [Why TEANAPS?](http://www.naver.com)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [Notice](https://github.com/fingeredman/teanaps/wiki#teanaps-text-analysis-apis-for-ecucation)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [What can you do with TEANAPS?](https://github.com/fingeredman/teanaps/wiki#notice)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [Why TEANAPS?](https://github.com/fingeredman/teanaps/wiki#why-teanaps)  
 
 ◥&nbsp;&nbsp;**INSTALL GUIDE**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [Quick Start](http://www.naver.com)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [Requirements](http://www.naver.com)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [Quick Start](https://github.com/fingeredman/teanaps/wiki/INSTALL-GUIDE#install-teanaps)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [Requirements](https://github.com/fingeredman/teanaps/wiki/INSTALL-GUIDE#requirements)  
 
 ◥&nbsp;&nbsp;**WEB SCRAPPER**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [Movie Review Scrapper](http://www.naver.com)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [News Article Scrapper](http://www.naver.com)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [AppStore Review Scrapper](http://www.naver.com)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [PlayStore Review Scrapper](http://www.naver.com)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [Movie Review Scrapper](https://github.com/fingeredman/teanaps/wiki/MOVIE-COMMENT-SCRAPPER#teanaps-movie-comment-scrapper)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [News Article Scrapper](https://github.com/fingeredman/teanaps/wiki/NEWS--SCRAPPER#teanaps-news-article-scrapper)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [AppStore Review Scrapper](https://github.com/fingeredman/teanaps/wiki/APPSTORE-REVIEW-SCRAPPER#teanaps-appstore-review-scrapper)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [PlayStore Review Scrapper](https://github.com/fingeredman/teanaps/wiki/PLAYSTORE--REVIEW-SCRAPPER#teanaps-playstore-review-scrapper)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ Naver Cafe Scrapper (TBU)  
 
 ◥&nbsp;&nbsp;**API DOCUMENTATION**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [Handler](http://www.naver.com)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [NLP](http://www.naver.com)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [Text Analysis](http://www.naver.com)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [Visualization](http://www.naver.com)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [Handler](https://github.com/fingeredman/teanaps/wiki/HANDLER#teanaps-user-guide)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [NLP](https://github.com/fingeredman/teanaps/wiki/NLP#teanaps-user-guide)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [Text Analysis](https://github.com/fingeredman/teanaps/wiki/TEXT-ANALYSIS#teanaps-user-guide)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [Visualization](https://github.com/fingeredman/teanaps/wiki/VISUALIZATION#teanaps-user-guide)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ Machine Learning (TBU)  
 
 ◥&nbsp;&nbsp;**OPEN API**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [ACCESS TOKEN 발급신청](http://www.naver.com)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [API References](http://www.naver.com)   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [ACCESS TOKEN 발급신청](https://github.com/fingeredman/teanaps/wiki/OPEN-API#teanaps-user-guide)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [API References](https://github.com/fingeredman/teanaps/wiki/OPEN-API#teanaps-open-api-list)   
 
 ◥&nbsp;&nbsp;**TUTORIAL**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [TBU](http://www.naver.com)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ (TBU)  
 
 ◥&nbsp;&nbsp;**USE CASES**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [Journal](http://www.naver.com)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [Project](http://www.naver.com)   
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [Lecture & Seminar](http://www.naver.com)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [Journal](https://github.com/fingeredman/teanaps/wiki/USE-CASES#teanaps-user-guide)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [Project](https://github.com/fingeredman/teanaps/wiki/USE-CASES#project)   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [Lecture & Seminar](https://github.com/fingeredman/teanaps/wiki/USE-CASES#lecture--seminar)
 
 ◥&nbsp;&nbsp;**APPENDIX**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [성능평가 결과](http://www.naver.com)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [형태소 품사 태그표](http://www.naver.com)   
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [개체명 태그표](http://www.naver.com)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [Release history](http://www.naver.com)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [Update History](http://www.naver.com)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [성능평가 결과](https://github.com/fingeredman/teanaps/wiki/APPENDIX#appendix)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [형태소 품사 태그표](https://github.com/fingeredman/teanaps/wiki/APPENDIX#teanaps-%ED%98%95%ED%83%9C%EC%86%8C-%ED%92%88%EC%82%AC%ED%83%9C%EA%B7%B8%ED%91%9C)   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [개체명 태그표](https://github.com/fingeredman/teanaps/wiki/APPENDIX#teanaps-%EA%B0%9C%EC%B2%B4%EB%AA%85-%ED%83%9C%EA%B7%B8%ED%91%9C)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [References](https://github.com/fingeredman/teanaps/wiki/APPENDIX#references)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [Release history](https://github.com/fingeredman/teanaps/wiki/APPENDIX#release-history)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [Update History](https://github.com/fingeredman/teanaps/wiki/APPENDIX#update-history)  
