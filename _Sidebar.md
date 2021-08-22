@@ -17,10 +17,11 @@ Contents
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ Naver Cafe Scrapper (TBU)  
 
 ◥&nbsp;&nbsp;**API DOCUMENTATION**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [Handler](https://github.com/fingeredman/teanaps/wiki/HANDLER#teanaps-user-guide)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [NLP](https://github.com/fingeredman/teanaps/wiki/NLP#teanaps-user-guide)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [Text Analysis](https://github.com/fingeredman/teanaps/wiki/TEXT-ANALYSIS#teanaps-user-guide)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [Visualization](https://github.com/fingeredman/teanaps/wiki/VISUALIZATION#teanaps-user-guide)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;● [Architecture](https://github.com/fingeredman/teanaps/wiki/ARCHITECTURE#teanaps-api-documentation)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [Handler](https://github.com/fingeredman/teanaps/wiki/HANDLER#teanaps-api-documentation)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [NLP](https://github.com/fingeredman/teanaps/wiki/NLP#teanaps-api-documentation)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [Text Analysis](https://github.com/fingeredman/teanaps/wiki/TEXT-ANALYSIS#teanaps-api-documentation)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [Visualization](https://github.com/fingeredman/teanaps/wiki/VISUALIZATION#teanaps-api-documentation)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ Machine Learning (TBU)  
 
 ◥&nbsp;&nbsp;**OPEN API**  
