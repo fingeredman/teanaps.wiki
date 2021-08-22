@@ -14,7 +14,6 @@ Contents
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [News Article Scrapper](http://www.naver.com)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [AppStore Review Scrapper](http://www.naver.com)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [PlayStore Review Scrapper](http://www.naver.com)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [Why TEANAPS?](http://www.naver.com)  
 
 ◥&nbsp;&nbsp;**API DOCUMENTATION**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [Handler](http://www.naver.com)  
