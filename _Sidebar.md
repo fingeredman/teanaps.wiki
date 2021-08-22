@@ -21,7 +21,7 @@ Contents
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [NLP](http://www.naver.com)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [Text Analysis](http://www.naver.com)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [Visualization](http://www.naver.com)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [Machine Learning](http://www.naver.com)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ Machine Learning (TBU)  
 
 ◥&nbsp;&nbsp;**OPEN API**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [ACCESS TOKEN 발급신청](http://www.naver.com)  
