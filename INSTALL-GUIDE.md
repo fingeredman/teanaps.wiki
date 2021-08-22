@@ -1,4 +1,4 @@
-## Install `TEANAPS`
+## `TEANAPS` Install Guide
 
 ### Quick Start
 - `Google Colabotory` 환경에서 아래 코드를 실행하여 간단하게 `TEANAPS`를 설치하고 활용할 수 있습니다.
