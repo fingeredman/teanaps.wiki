@@ -15,7 +15,7 @@
 > Notes :  
 > - import시 최초 1회 경고메시지 (Warnning)가 출력될 수 있습니다. 무시하셔도 좋습니다.
 
-- `teanaps.nlp.MorphologicalAnalyzer.parse(sentence)` [[Top]](#teanaps-architecture)
+- `teanaps.nlp.MorphologicalAnalyzer.parse(sentence)` [[Top]](https://github.com/fingeredman/teanaps/wiki/NLP#teanaps-api-documentation)
   - 문장을 형태소 분석하고 그 결과를 반환합니다.
   - Parameters
     - *sentence (str) : 한국어 또는 영어로 구성된 문장. 최대 128자.*
@@ -35,11 +35,11 @@
     > ```
 
     > Notes :  
-    > - `TEANAPS` 형태소분석기의 품사태그는 세종말뭉치 품사태그를 기본으로 사용합니다. 품사태그표는 [Appendix](./teanaps_user_guide-appendix.md#teanaps-형태소-품사태그표)를 참고해주세요.
+    > - `TEANAPS` 형태소분석기의 품사태그는 세종말뭉치 품사태그를 기본으로 사용합니다. 품사태그표는 [Appendix](https://github.com/fingeredman/teanaps/wiki/APPENDIX#teanaps-%ED%98%95%ED%83%9C%EC%86%8C-%ED%92%88%EC%82%AC%ED%83%9C%EA%B7%B8%ED%91%9C)를 참고해주세요.
     > - `TEANAPS` 형태소분석기 성능은 선택한 오픈소스 형태소분석기와 동일합니다.
-    > - `TEANAPS` [개체명인식기](#22-teanapsnlpnamedentityrecognizer)와 [구문분석기](#23-teanapsnlpsyntaxanalyzer)를 활용하면 더 높은 정확도로 형태소분석을 수행할 수 있습니다. ([성능평가 결과 살펴보기](./teanaps_user_guide-appendix.md#teanaps-성능평가-결과))
+    > - `TEANAPS` [개체명인식기](#22-teanapsnlpnamedentityrecognizer)와 [구문분석기](#23-teanapsnlpsyntaxanalyzer)를 활용하면 더 높은 정확도로 형태소분석을 수행할 수 있습니다. ([성능평가 결과 살펴보기](https://github.com/fingeredman/teanaps/wiki/APPENDIX#appendix))
 
-- `teanaps.nlp.MorphologicalAnalyzer.set_tagger(tagger)` [[Top]](#teanaps-architecture)
+- `teanaps.nlp.MorphologicalAnalyzer.set_tagger(tagger)` [[Top]](https://github.com/fingeredman/teanaps/wiki/NLP#teanaps-api-documentation)
   - 형태소 분석기를 선택합니다. 형태소 분석기는 `MeCab`, `Okt (Twitter)`, `Kkma`, `NLTK` 총 4가지를 지원합니다. 형태소 분석기를 선택하지 않으면 기본으로 한국어는 `OKt`, 영어는 `NLTK` 형태소 분석기를 사용합니다.
   - Parameters
     - *tagger (str) : 형태소 분석기 {"okt", "mecab", "kkma"} 중 하나 입력.*
@@ -75,7 +75,7 @@
 > - 모델 파일을 별도로 [다운로드](https://drive.google.com/file/d/1uqiT7S8AnUbcKYTlrVflaRBurhffEG3f/view?usp=sharing)하여 파일 경로를 `model_path` 변수에 포함해야합니다.
 > - import시 최초 1회 경고메시지 (Warnning)가 출력될 수 있습니다. 무시하셔도 좋습니다.
 
-- `teanaps.nlp.NamedEntityRecognizer.parse(sentence)` [[Top]](#teanaps-architecture)
+- `teanaps.nlp.NamedEntityRecognizer.parse(sentence)` [[Top]](https://github.com/fingeredman/teanaps/wiki/NLP#teanaps-api-documentation)
   - 문장에서 개체명을 인식하고 그 결과를 반환합니다.
   - Parameters
     - *sentence (str) : 한국어 또는 영어로 구성된 문장. 최대 128자.*
@@ -96,10 +96,10 @@
 
     > Notes :  
     > - `TEANAPS` 개체명인식기의 개체명 태그는 총 16종으로 구분됩니다. 태그 종류 및 구분은 [정보통신단체표준 (TTAS)](http://committee.tta.or.kr/data/standard_view.jsp?nowPage=32&pk_num=TTAK.KO-10.0852&nowSu=318&rn=1)을 따릅니다.
-    > - 개체명 태그표는 [Appendix](./teanaps_user_guide-appendix.md#teanaps-개체명-태그표)를 참고해주세요.
-    > - `TEANAPS` 개체명인식기의 성능 및 특징은 [성능평가 결과](./teanaps_user_guide-appendix.md#teanaps-성능평가-결과)를 참고해주세요.
+    > - 개체명 태그표는 [Appendix](https://github.com/fingeredman/teanaps/wiki/APPENDIX#teanaps-%EA%B0%9C%EC%B2%B4%EB%AA%85-%ED%83%9C%EA%B7%B8%ED%91%9C)를 참고해주세요.
+    > - `TEANAPS` 개체명인식기의 성능 및 특징은 [성능평가 결과](https://github.com/fingeredman/teanaps/wiki/APPENDIX#appendix)를 참고해주세요.
 
-- `teanaps.nlp.NamedEntityRecognizer.parse_sentence(sentence)` [[Top]](#teanaps-architecture)
+- `teanaps.nlp.NamedEntityRecognizer.parse_sentence(sentence)` [[Top]](https://github.com/fingeredman/teanaps/wiki/NLP#teanaps-api-documentation)
   - 문장에서 개체명을 인식하고 그 결과를 반환합니다.
   - Parameters
     - *sentence (str) : 한국어 또는 영어로 구성된 문장. 최대 128자.*
@@ -118,7 +118,7 @@
     > "<TEANAPS:UN>는 텍스트 마이닝을 위한 <Python:UN> 패키지 입니다."
     > ```
 
-- `teanaps.nlp.NamedEntityRecognizer.get_weight(sentence)` [[Top]](#teanaps-architecture)
+- `teanaps.nlp.NamedEntityRecognizer.get_weight(sentence)` [[Top]](https://github.com/fingeredman/teanaps/wiki/NLP#teanaps-api-documentation)
   - 문장에서 개체명을 인식하고 각 형태소별 가중치를 반환합니다.
   - Parameters
     - *sentence (str) : 한국어 또는 영어로 구성된 문장. 최대 128자.*
@@ -139,7 +139,7 @@
     > [0.41024893522262573, 0.08311055600643158, 0.1084287092089653, 0.1453726887702942, 0.25153452157974243, 0.004453524947166443, 0.0038948641158640385, 0.0018726392881944776, 0.0029991772025823593, 0.0017985135782510042, 0.001928122597746551, 0.0021339845843613148, 0.0020090234465897083, 0.14324823021888733, 0.20584315061569214, 0.11403589695692062, 0.14470143616199493, 0.09357250481843948, 0.0024957722052931786, 0.0019250106997787952, 0.004643643740564585]
     > ```
 
-- `teanaps.nlp.NamedEntityRecognizer.draw_sentence_weight(sentence)` [[Top]](#teanaps-architecture)
+- `teanaps.nlp.NamedEntityRecognizer.draw_sentence_weight(sentence)` [[Top]](https://github.com/fingeredman/teanaps/wiki/NLP#teanaps-api-documentation)
   - 문장에서 개체로 인식된 형태소에 대한 가중치를 text attention 그래프로 출력합니다.
   - Parameters
     - *sentence (str) : 한국어 또는 영어로 구성된 문장. 최대 128자.*
@@ -153,9 +153,9 @@
     > ner.draw_sentence_weight(sentence)
     > ```
     > Output (in Jupyter Notebook) :  
-    > ![ner_weight](../../data/sample_image/ner_weight.png)
+    > ![ner_weight](https://github.com/fingeredman/teanaps/blob/master/data/sample_image/ner_weight.png)
 
-- `teanaps.nlp.NamedEntityRecognizer.draw_weight(sentence)` [[Top]](#teanaps-architecture)
+- `teanaps.nlp.NamedEntityRecognizer.draw_weight(sentence)` [[Top]](https://github.com/fingeredman/teanaps/wiki/NLP#teanaps-api-documentation)
   - 문장에서 개체로 인식된 형태소에 대한 가중치를 히스토그램으로 출력합니다.
   - Parameters
     - *sentence (str) : 한국어 또는 영어로 구성된 문장. 최대 128자.*
@@ -169,7 +169,7 @@
     > ner.draw_weight(sentence)
     > ```
     > Output (in Jupyter Notebook) :  
-    > ![ner_weight_histogram](../../data/sample_image/ner_weight_histogram.png)
+    > ![ner_weight_histogram](https://github.com/fingeredman/teanaps/blob/master/data/sample_image/ner_weight_histogram.png)
 
 ##### 2.3. `teanaps.nlp.SyntaxAnalyzer`
 
@@ -183,7 +183,7 @@
 > Notes :  
 > - import시 최초 1회 경고메시지 (Warnning)가 출력될 수 있습니다. 무시하셔도 좋습니다.
 
-- `teanaps.nlp.SyntaxAnalyzer.parse(ma_result, ner_result)` [[Top]](#teanaps-architecture)
+- `teanaps.nlp.SyntaxAnalyzer.parse(ma_result, ner_result)` [[Top]](https://github.com/fingeredman/teanaps/wiki/NLP#teanaps-api-documentation)
   - 형태소 분석과 개체명 인식 결과를 바탕으로 문장 구조를 파악하고 그 결과를 반환합니다.
   - Parameters
     - *ma_result (list) : (형태소, 품사, 단어위치) 구조의 Tuple을 포함하는 리스트. `teanaps.nlp.ma.parse` 참고.*
@@ -205,7 +205,7 @@
     > [('TEANAPS', 'NNP', 'UN', (0, 7)), ('는', 'JX', 'UN', (7, 8)), ('텍스트', 'NNG', 'UN', (9, 12)), ('마이닝', 'NNP', 'UN', (13, 16)), ('을', 'JKO', 'UN', (16, 17)), ('위한', 'VV+ETM', 'UN', (18, 20)), ('Python', 'NNP', 'UN', (21, 27)), ('패키지', 'NNG', 'UN', (28, 31)), ('입니다', 'VCP+EF', 'UN', (32, 35)), ('.', 'SW', 'UN', (35, 36))]
     > ```
 
-- `teanaps.nlp.SyntaxAnalyzer.get_phrase(sentence, sa_result)` [[Top]](#teanaps-architecture)
+- `teanaps.nlp.SyntaxAnalyzer.get_phrase(sentence, sa_result)` [[Top]](https://github.com/fingeredman/teanaps/wiki/NLP#teanaps-api-documentation)
   - 문장의 구조를 파악하고 어절단위로 나눈 결과를 반환합니다.
   - Parameters
     - *sentence (str) : 한국어 또는 영어로 구성된 문장. 최대 128자.*
@@ -228,7 +228,7 @@
     > ['TEANAPS는', '텍스트 마이닝을', '위한 Python 패키지 입니다.']
     > ```
 
-- `teanaps.nlp.SyntaxAnalyzer.get_sentence_tree(sentence, sa_result)` [[Top]](#teanaps-architecture)
+- `teanaps.nlp.SyntaxAnalyzer.get_sentence_tree(sentence, sa_result)` [[Top]](https://github.com/fingeredman/teanaps/wiki/NLP#teanaps-api-documentation)
   - 형태소 분석과 개체명 인식 결과를 바탕으로 문장 구조를 트리 구조로 생성하고 그 결과를 반환합니다.
   - Parameters
     - *sentence (str) : 한국어 또는 영어로 구성된 문장. 최대 128자.*
@@ -252,7 +252,7 @@
     > [(0, 1), (1, 4), (4, 11), (1, 5), (5, 12), (0, 2), (2, 6), (6, 13), (6, 14), (2, 7), (7, 15), (0, 3), (3, 8), (8, 16), (3, 9), (9, 17), (9, 18), (3, 10), (10, 19), (10, 20)]
     > ```
 
-- `teanaps.nlp.SyntaxAnalyzer.draw_sentence_tree(sentence, label_list, edge_list)` [[Top]](#teanaps-architecture)
+- `teanaps.nlp.SyntaxAnalyzer.draw_sentence_tree(sentence, label_list, edge_list)` [[Top]](https://github.com/fingeredman/teanaps/wiki/NLP#teanaps-api-documentation)
   - 형태소 분석과 개체명 인식 결과를 바탕으로 생성된 트리 구조의 문장을 트리 그래프로 출력합니다.
   - Parameters
     - *sentence (str) : 한국어 또는 영어로 구성된 문장. 최대 128자.*
@@ -270,7 +270,7 @@
     > sa.draw_sentence_tree(sentence, label_list, edge_list)
     > ```
     > Output (in Jupyter Notebook) :  
-    > ![sa_sentence_tree](../../data/sample_image/sa_sentence_tree.png)
+    > ![sa_sentence_tree](https://github.com/fingeredman/teanaps/blob/master/data/sample_image/sa_sentence_tree.png)
 
 ##### 2.4. `teanaps.nlp.Processing`
 
@@ -284,7 +284,7 @@
 > Notes :  
 > - import시 최초 1회 경고메시지 (Warnning)가 출력될 수 있습니다. 무시하셔도 좋습니다.
 
-- `teanaps.nlp.Processing.get_cnoun()` [[Top]](#teanaps-architecture)
+- `teanaps.nlp.Processing.get_cnoun()` [[Top]](https://github.com/fingeredman/teanaps/wiki/NLP#teanaps-api-documentation)
   - `TEANAPS`에서 기본으로 제공하는 복합명사 리스트를 호출하고 그 결과를 반환합니다.
   - Parameters
     - *None*
@@ -302,7 +302,7 @@
     > ['텍스트마이닝', '텍스트분석', '자연어처리', '지능정보학회', '비정형데이터', '악성댓글', '걸그룹', '쇼케이스', '허위유포', '흔들의자']
     > ```
 
-- `teanaps.nlp.Processing.add_cnoun(word/word_list)` [[Top]](#teanaps-architecture)
+- `teanaps.nlp.Processing.add_cnoun(word/word_list)` [[Top]](https://github.com/fingeredman/teanaps/wiki/NLP#teanaps-api-documentation)
   - `TEANAPS`에서 기본으로 제공하는 복합명사 리스트에 임의의 복합명사 또는 복합명사 리스트를 추가합니다.
   - Parameters
     - *word/word_list (str/list) : 복합명사 또는 복합명사를 포함하는 리스트*
@@ -336,7 +336,7 @@
     > ['비정형데이터', '악성댓글', '걸그룹', '쇼케이스', '허위유포', '흔들의자', '전기자동차', '장난감자동차', '이차전지', '전동트렁크']
     > ```
 
-- `teanaps.nlp.Processing.remove_cnoun(word/word_list)` [[Top]](#teanaps-architecture)
+- `teanaps.nlp.Processing.remove_cnoun(word/word_list)` [[Top]](https://github.com/fingeredman/teanaps/wiki/NLP#teanaps-api-documentation)
   - 전체 복합명사 리스트에서 복합명사 또는 복합명사 리스트를 모두 삭제합니다.
   - Parameters
     - *word/word_list (str/list) : 복합명사 또는 복합명사를 포함하는 리스트*
@@ -370,7 +370,7 @@
     > ['텍스트마이닝', '텍스트분석', '자연어처리', '지능정보학회', '비정형데이터', '악성댓글', '걸그룹', '쇼케이스', '허위유포', '흔들의자']
     > ```
 
-- `teanaps.nlp.Processing.clear_cnoun()` [[Top]](#teanaps-architecture)
+- `teanaps.nlp.Processing.clear_cnoun()` [[Top]](https://github.com/fingeredman/teanaps/wiki/NLP#teanaps-api-documentation)
   - 전체 복합명사 리스트에서 복합명사 또는 복합명사 리스트를 모두 삭제합니다.
   - Parameters
     - *None*
@@ -391,7 +391,7 @@
     > []
     > ```
 
-- `teanaps.nlp.Processing.set_org_cnoun()` [[Top]](#teanaps-architecture)
+- `teanaps.nlp.Processing.set_org_cnoun()` [[Top]](https://github.com/fingeredman/teanaps/wiki/NLP#teanaps-api-documentation)
   - 복합명사 리스트를 `TEANAPS`에서 기본으로 제공하는 복합명사 리스트로 초기화합니다.
   - Parameters
     - *None*
@@ -412,7 +412,7 @@
     > ['텍스트마이닝', '텍스트분석', '자연어처리', '지능정보학회', '비정형데이터', '악성댓글', '걸그룹', '쇼케이스', '허위유포', '흔들의자']
     > ```
 
-- `teanaps.nlp.Processing.is_cnoun(word)` [[Top]](#teanaps-architecture)
+- `teanaps.nlp.Processing.is_cnoun(word)` [[Top]](https://github.com/fingeredman/teanaps/wiki/NLP#teanaps-api-documentation)
   - 단어가 복합명사 리스트에 포함되어있는지 여부를 확인하고 그 결과를 반환합니다.
   - Parameters
     - *word (str) : 복합명사*
@@ -440,7 +440,7 @@
     > False
     > ```
 
-- `teanaps.nlp.Processing.get_stopword()` [[Top]](#teanaps-architecture)
+- `teanaps.nlp.Processing.get_stopword()` [[Top]](https://github.com/fingeredman/teanaps/wiki/NLP#teanaps-api-documentation)
   - `TEANAPS`에서 기본으로 제공하는 불용어를 호출하고 그 결과를 반환합니다.
   - Parameters
     - *None*
@@ -458,7 +458,7 @@
     > ['ㅗ', 'ㅛ', 'ㅜ', 'ㅠ', 'ㅡ', 'ㅣ', '', '은', '는', '이']
     > ```
 
-- `teanaps.nlp.Processing.add_stopword(word/word_list)` [[Top]](#teanaps-architecture)
+- `teanaps.nlp.Processing.add_stopword(word/word_list)` [[Top]](https://github.com/fingeredman/teanaps/wiki/NLP#teanaps-api-documentation)
   - `TEANAPS`에서 기본으로 제공하는 불용어 리스트에 임의의 불용어 또는 불용어 리스트를 추가합니다.
   - Parameters
     - *word/word_list (str/list) : 불용어 또는 불용어를 포함하는 리스트*
@@ -492,7 +492,7 @@
     > ['ㅡ', 'ㅣ', '', '은', '는', '이', '가', '으로', '로서', '때문에']
     > ```
 
-- `teanaps.nlp.Processing.remove_stopword(word/word_list)` [[Top]](#teanaps-architecture)
+- `teanaps.nlp.Processing.remove_stopword(word/word_list)` [[Top]](https://github.com/fingeredman/teanaps/wiki/NLP#teanaps-api-documentation)
   - 전체 불용어 리스트에서 불용어 또는 불용어 리스트를 모두 삭제합니다.
   - Parameters
     - *word/word_list (str/list) : 불용어 또는 불용어를 포함하는 리스트*
@@ -526,7 +526,7 @@
     > ['ㅖ', 'ㅗ', 'ㅛ', 'ㅜ', 'ㅠ', 'ㅡ', 'ㅣ', '', '으로', '로서']
     > ```
 
-- `teanaps.nlp.Processing.clear_stopword()` [[Top]](#teanaps-architecture)
+- `teanaps.nlp.Processing.clear_stopword()` [[Top]](https://github.com/fingeredman/teanaps/wiki/NLP#teanaps-api-documentation)
   - 전체 불용어 리스트에서 불용어 또는 불용어 리스트를 모두 삭제합니다.
   - Parameters
     - *None*
@@ -547,7 +547,7 @@
     > []
     > ```
 
-- `teanaps.nlp.Processing.set_org_stopword()` [[Top]](#teanaps-architecture)
+- `teanaps.nlp.Processing.set_org_stopword()` [[Top]](https://github.com/fingeredman/teanaps/wiki/NLP#teanaps-api-documentation)
   - 불용어 리스트를 `TEANAPS`에서 기본으로 제공하는 불용어 리스트로 초기화합니다.
   - Parameters
     - *None*
@@ -568,7 +568,7 @@
     > ['ㅗ', 'ㅛ', 'ㅜ', 'ㅠ', 'ㅡ', 'ㅣ', '', '은', '는', '이']
     > ```
 
-- `teanaps.nlp.Processing.is_stopword(word)` [[Top]](#teanaps-architecture)
+- `teanaps.nlp.Processing.is_stopword(word)` [[Top]](https://github.com/fingeredman/teanaps/wiki/NLP#teanaps-api-documentation)
   - 단어가 불용어 리스트에 포함되어있는지 여부를 확인하고 그 결과를 반환합니다.
   - Parameters
     - *word (str) : 불용어*
@@ -596,7 +596,7 @@
     > False
     > ```
 
-- `teanaps.nlp.Processing.start_timer()` [[Top]](#teanaps-architecture)
+- `teanaps.nlp.Processing.start_timer()` [[Top]](https://github.com/fingeredman/teanaps/wiki/NLP#teanaps-api-documentation)
   - 타이머를 초기화하고 다시 시작합니다.
   - Parameters
     - *None*
@@ -609,7 +609,7 @@
     > pro.start_timer()
     > ```
 
-- `teanaps.nlp.Processing.lab_timer()` [[Top]](#teanaps-architecture)
+- `teanaps.nlp.Processing.lab_timer()` [[Top]](https://github.com/fingeredman/teanaps/wiki/NLP#teanaps-api-documentation)
   - 타이머 랩타임을 기록하고 그 결과를 반환합니다.
   - Parameters
     - *None*
@@ -638,7 +638,7 @@
     > [(1, 1.0033), (2, 3.0068)]
     > ```
 
-- `teanaps.nlp.Processing.sentence_splitter(paragraph)` [[Top]](#teanaps-architecture)
+- `teanaps.nlp.Processing.sentence_splitter(paragraph)` [[Top]](https://github.com/fingeredman/teanaps/wiki/NLP#teanaps-api-documentation)
   - 여러개 문장이 포함된 문단을 문장 단위로 구분하고 그 결과를 반환합니다.
   - Parameters
     - *paragraph (str) : 한국어 또는 영어로 구성된 문단*
@@ -657,7 +657,7 @@
     > ['어머나...', '안녕하세요.', 'TEANAPS를 다시 찾아주셨군요!']
     > ```
 
-- `teanaps.nlp.Processing.get_token_position(sentence, tag_list)` [[Top]](#teanaps-architecture)
+- `teanaps.nlp.Processing.get_token_position(sentence, tag_list)` [[Top]](https://github.com/fingeredman/teanaps/wiki/NLP#teanaps-api-documentation)
   - 문장의 띄어쓰기 오류를 보정하고 그 결과를 반환합니다.
   - Parameters
     - *sentence (str) : 한국어 또는 영어로 구성된 문장. 최대 128자.*
@@ -678,7 +678,7 @@
     > [('TEANAPS', 'UN', (0, 7)), ('Python', 'UN', (21, 27))]
     > ```
 
-- `teanaps.nlp.Processing.language_detector(sentence)` [[Top]](#teanaps-architecture)
+- `teanaps.nlp.Processing.language_detector(sentence)` [[Top]](https://github.com/fingeredman/teanaps/wiki/NLP#teanaps-api-documentation)
   - 문장의 언어를 식별하고 그 결과를 반환합니다.
   - Parameters
     - *sentence (str) : 한국어 또는 영어로 구성된 문장. 최대 128자.*
@@ -708,7 +708,7 @@
     > en
     > ```
 
-- `teanaps.nlp.Processing.iteration_remover(sentence, replace_char=".")` [[Top]](#teanaps-architecture)
+- `teanaps.nlp.Processing.iteration_remover(sentence, replace_char=".")` [[Top]](https://github.com/fingeredman/teanaps/wiki/NLP#teanaps-api-documentation)
   - 문장에서 무의미하게 반복되는 패턴을 찾아내 "."으로 치환한 문장을 반환합니다.
   - Parameters
     - *sentence (str) : 한국어 또는 영어로 구성된 문장. 최대 128자.*
@@ -728,7 +728,7 @@
     > TEANAPS는 텍스트 마이닝을 위한 Python 패키지입니다ㅋ........
     > ```
 
-- `teanaps.nlp.Processing.get_plain_text(sentence, pos_list=[], word_index=0, pos_index=1, tag_index=1, tag=True)` [[Top]](#teanaps-architecture)
+- `teanaps.nlp.Processing.get_plain_text(sentence, pos_list=[], word_index=0, pos_index=1, tag_index=1, tag=True)` [[Top]](https://github.com/fingeredman/teanaps/wiki/NLP#teanaps-api-documentation)
   - 형태소 또는 개체명 태그를 "/"로 구분해 태깅하여 문장 형태로 생성하고 그 결과를 반환합니다.
   - Parameters
     - *sentence (str) : 한국어 또는 영어로 구성된 문장. 최대 128자.*
@@ -758,7 +758,7 @@
     > TEANAPS/OL 는/JX 텍스트/NNG 마이닝/NNP 을/JKO 위한/VV+ETM Python/OL 패키지/NNG 입니다/VCP+EF ./SW
     > ```
 
-- `teanaps.nlp.Processing.replacer(sentence)` [[Top]](#teanaps-architecture)
+- `teanaps.nlp.Processing.replacer(sentence)` [[Top]](https://github.com/fingeredman/teanaps/wiki/NLP#teanaps-api-documentation)
   - 문장에서 축약된 표현을 찾아 원래의 표현으로 수정하고 그 결과를 반환합니다.
   - Parameters
     - *sentence (str) : 한국어 또는 영어로 구성된 문장. 최대 128자.*
@@ -777,7 +777,7 @@
     > If it is to be, it is up to me.
     > ```
 
-- `teanaps.nlp.Processing.masking(sentence, replace_char="*", ner_tag_list=[], model_path="")` [[Top]](#teanaps-architecture)
+- `teanaps.nlp.Processing.masking(sentence, replace_char="*", ner_tag_list=[], model_path="")` [[Top]](https://github.com/fingeredman/teanaps/wiki/NLP#teanaps-api-documentation)
   - 문장에서 추출된 개체명을 다른 문자열로 치환하고 그 결과를 반환합니다.
   - Parameters
     - *sentence (str) : 한국어 또는 영어로 구성된 문장. 최대 128자.*
@@ -799,7 +799,7 @@
     > 제 이름은 ******이고 연락처는 ************* 입니다.
     > ```
 
-- `teanaps.nlp.Processing.sentence_splitter(paragraph)` [[Top]](#teanaps-architecture)
+- `teanaps.nlp.Processing.sentence_splitter(paragraph)` [[Top]](https://github.com/fingeredman/teanaps/wiki/NLP#teanaps-api-documentation)
   - 문단을 문장 단위로 구분하여 리스트로 변환하고 그 결과를 반환합니다.
   - Parameters
     - *paragraph (str) : 한국어 또는 영어로 구성된 문단.*
