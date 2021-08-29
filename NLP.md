@@ -100,7 +100,7 @@
     > - `TEANAPS` 개체명인식기의 성능 및 특징은 [성능평가 결과](https://github.com/fingeredman/teanaps/wiki/APPENDIX#appendix)를 참고해주세요.
 
 - `teanaps.nlp.NamedEntityRecognizer.parse_sentence(sentence)` [[Top]](https://github.com/fingeredman/teanaps/wiki/NLP#teanaps-api-documentation)
-  - 문장에서 개체명을 인식하고 그 결과를 반환합니다.
+  - 문장에서 개체명을 인식하고 그 결과를 문장 형태로 반환합니다.
   - Parameters
     - *sentence (str) : 한국어 또는 영어로 구성된 문장. 최대 128자.*
   - Returns
