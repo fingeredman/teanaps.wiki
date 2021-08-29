@@ -25,13 +25,13 @@
 
     > Python Code (in Jupyter Notebook) :
     > ```python
-    > sentence = "TEANAPS는 텍스트 마이닝을 위한 Python 패키지 입니다."
+    > sentence = "TEANAPS는 텍스트 마이닝을 위한 Python 라이브러리 입니다."
     > result = ma.parse(sentence)
     > print(result)
     > ```
     > Output (in Jupyter Notebook) :
     > ```python
-    > [('TEANAPS', 'OL', (0, 7)), ('는', 'VV', (7, 8)), ('텍스트', 'NNG', (9, 12)), ('마', 'NNG', (13, 14)), ('이닝', 'NNG', (14, 16)), ('을', 'JC', (16, 17)), ('위', 'NNG', (18, 19)), ('한', 'JC', (19, 20)), ('Python', 'OL', (21, 27)), ('패키지', 'NNG', (28, 31)), ('입니다', 'VA', (32, 35)), ('.', 'SW', (35, 36))]
+    > [('TEANAPS', 'OL', (0, 7)), ('는', 'VV', (7, 8)), ('텍스트', 'NNG', (9, 12)), ('마', 'NNG', (13, 14)), ('이닝', 'NNG', (14, 16)), ('을', 'JC', (16, 17)), ('위', 'NNG', (18, 19)), ('한', 'JC', (19, 20)), ('Python', 'OL', (21, 27)), ('라이브러리', 'NNG', (28, 33)), ('입니다', 'VA', (34, 37)), ('.', 'SW', (37, 38))]
     > ```
 
     > Notes :  
