@@ -284,6 +284,167 @@
 > Notes :  
 > - import시 최초 1회 경고메시지 (Warnning)가 출력될 수 있습니다. 무시하셔도 좋습니다.
 
+- `teanaps.nlp.Processing.get_synonym()` [[Top]](https://github.com/fingeredman/teanaps/wiki/NLP#teanaps-api-documentation)
+  - `TEANAPS`에서 기본으로 제공하는 동의어 리스트를 호출하고 그 결과를 반환합니다.
+  - Parameters
+    - *None*
+  - Returns
+    - *result (list) : 동의어를 모두 포함하는 리스트.*
+  - Examples
+
+    > Python Code (in Jupyter Notebook) :
+    > ```python
+    > result = pro.get_synonym()
+    > print(result)
+    > ```
+    > Output (in Jupyter Notebook) :
+    > ```python
+    > {'맨체스터 유나이티드': ['맨체스터 유나이티드', '맨유'],
+    >  '아이폰': ['아이폰', 'iphone', '사과폰', '아이폰3s', '아이폰3', '아이폰6', '아이폰x']
+    > }
+    > ```
+
+- `teanaps.nlp.Processing.add_synonym(word_dict)` [[Top]](https://github.com/fingeredman/teanaps/wiki/NLP#teanaps-api-documentation)
+  - `TEANAPS`에서 기본으로 제공하는 동의어 리스트에 임의의 동의어를 추가합니다.
+  - Parameters
+    - *word_dict (dict) : 동의어 관계가 정의된 딕셔너리*
+  - Returns
+    - *None*
+  - Examples
+
+    > Python Code (in Jupyter Notebook) :
+    > ```python
+    > pro.add_synonym({"아이폰": ["아이폰13", "아이폰13 프로"]})
+    >
+    > result = pro.get_synonym()
+    > print(result)
+    > ```
+    > Output (in Jupyter Notebook) :
+    > ```python
+    > #{'맨체스터 유나이티드': ['맨체스터 유나이티드', '맨유'],
+    > # '아이폰': ['아이폰', 'iphone', '사과폰', '아이폰3s', '아이폰3', '아이폰6', '아이폰x']
+    > #}
+    > {'맨체스터 유나이티드': ['맨체스터 유나이티드', '맨유'],
+    >  '아이폰': ['아이폰', 'iphone', '사과폰', '아이폰3s', '아이폰3', '아이폰6', '아이폰x', '아이폰13', '아이폰13 프로']
+    > }
+    > ```
+
+- `teanaps.nlp.Processing.remove_synonym(word/word_list)` [[Top]](https://github.com/fingeredman/teanaps/wiki/NLP#teanaps-api-documentation)
+  - 전체 동의어 리스트에서 동의어 또는 동의어 리스트에 포함된 모든 동의어를 삭제합니다.
+  - Parameters
+    - *word/word_list (str/list) : 동의어 또는 동의어를 포함하는 리스트*
+  - Returns
+    - *None*
+  - Examples
+
+    > Python Code (in Jupyter Notebook) :
+    > ```python
+    > pro.remove_synonym("아이폰3")
+    >
+    > result = pro.get_synonym()
+    > print(result)
+    > ```
+    > Output (in Jupyter Notebook) :
+    > ```python
+    > #{'맨체스터 유나이티드': ['맨체스터 유나이티드', '맨유'],
+    > # '아이폰': ['아이폰', 'iphone', '사과폰', '아이폰3s', '아이폰3', '아이폰6', '아이폰x', '아이폰13', '아이폰13 프로']
+    > #}
+    > {'맨체스터 유나이티드': ['맨체스터 유나이티드', '맨유'],
+    >  '아이폰': ['아이폰', 'iphone', '사과폰', '아이폰3s', '아이폰6', '아이폰x', '아이폰13', '아이폰13 프로']
+    > }
+    > ```
+
+    > Python Code (in Jupyter Notebook) :
+    > ```python
+    > pro.remove_synonym(["iphone", "사과폰", "아이폰3s"])
+    >
+    > result = pro.get_synonym()
+    > print(result)
+    > ```
+    > Output (in Jupyter Notebook) :
+    > ```python
+    > #{'맨체스터 유나이티드': ['맨체스터 유나이티드', '맨유'],
+    > # '아이폰': ['아이폰', 'iphone', '사과폰', '아이폰3s', '아이폰6', '아이폰x', '아이폰13', '아이폰13 프로']
+    > #}
+    > {'맨체스터 유나이티드': ['맨체스터 유나이티드', '맨유'],
+    >  '아이폰': ['아이폰', '아이폰6', '아이폰x', '아이폰13', '아이폰13 프로']
+    > }
+    > ```
+
+- `teanaps.nlp.Processing.pro.clear_synonym()` [[Top]](https://github.com/fingeredman/teanaps/wiki/NLP#teanaps-api-documentation)
+  - 전체 동의어 리스트에서 동의어를 모두 삭제합니다.
+  - Parameters
+    - *None*
+  - Returns
+    - *None*
+  - Examples
+
+    > Python Code (in Jupyter Notebook) :
+    > ```python
+    > pro.clear_synonym()
+    >
+    > result = pro.get_synonym()
+    > print(result)
+    > ```
+    > Output (in Jupyter Notebook) :
+    > ```python
+    > #{'맨체스터 유나이티드': ['맨체스터 유나이티드', '맨유'],
+    > # '아이폰': ['아이폰', '아이폰6', '아이폰x', '아이폰13', '아이폰13 프로']
+    > #}
+    > {'': ['']}
+    > ```
+
+- `teanaps.nlp.Processing.set_org_synonym()` [[Top]](https://github.com/fingeredman/teanaps/wiki/NLP#teanaps-api-documentation)
+  - 동의어 리스트를 `TEANAPS`에서 기본으로 제공하는 동의어 리스트로 초기화합니다.
+  - Parameters
+    - *None*
+  - Returns
+    - *None*
+  - Examples
+
+    > Python Code (in Jupyter Notebook) :
+    > ```python
+    > pro.set_org_synonym()
+    >
+    > result = pro.get_synonym()
+    > print(result)
+    > ```
+    > Output (in Jupyter Notebook) :
+    > ```python
+    > #{'': ['']}
+    > {'맨체스터 유나이티드': ['맨체스터 유나이티드', '맨유'],
+    >  '아이폰': ['아이폰', 'iphone', '사과폰', '아이폰3s', '아이폰3', '아이폰6', '아이폰x']
+    > }
+    > ```
+
+- `teanaps.nlp.Processing.is_synonym(word)` [[Top]](https://github.com/fingeredman/teanaps/wiki/NLP#teanaps-api-documentation)
+  - 단어가 복합명사 리스트에 포함되어있는지 여부를 확인하고 그 결과를 반환합니다.
+  - Parameters
+    - *word (str) : 동의어*
+  - Returns
+    - *result (bool) : 동의어 포함여부. True or False*
+  - Examples
+
+    > Python Code (in Jupyter Notebook) :
+    > ```python
+    > result = pro.is_synonym("맨체스터 유나이티드")
+    > print(result)
+    > ```
+    > Output (in Jupyter Notebook) :
+    > ```python
+    > True
+    > ```
+
+    > Python Code (in Jupyter Notebook) :
+    > ```python
+    > result = pro.is_synonym("맨체스터 시티")
+    > print(result)
+    > ```
+    > Output (in Jupyter Notebook) :
+    > ```python
+    > False
+    > ```
+
 - `teanaps.nlp.Processing.get_cnoun()` [[Top]](https://github.com/fingeredman/teanaps/wiki/NLP#teanaps-api-documentation)
   - `TEANAPS`에서 기본으로 제공하는 복합명사 리스트를 호출하고 그 결과를 반환합니다.
   - Parameters
@@ -638,25 +799,6 @@
     > [(1, 1.0033), (2, 3.0068)]
     > ```
 
-- `teanaps.nlp.Processing.sentence_splitter(paragraph)` [[Top]](https://github.com/fingeredman/teanaps/wiki/NLP#teanaps-api-documentation)
-  - 여러개 문장이 포함된 문단을 문장 단위로 구분하고 그 결과를 반환합니다.
-  - Parameters
-    - *paragraph (str) : 한국어 또는 영어로 구성된 문단*
-  - Returns
-    - *result (list) : 문단에 포함된 문장을 포함하는 리스트.*
-  - Examples
-
-    > Python Code (in Jupyter Notebook) :
-    > ```python
-    > paragraph = "어머나...안녕하세요. TEANAPS를 다시 찾아주셨군요!"
-    > result = pro.sentence_splitter(paragraph)
-    > print(result)
-    > ```
-    > Output (in Jupyter Notebook) :
-    > ```python
-    > ['어머나...', '안녕하세요.', 'TEANAPS를 다시 찾아주셨군요!']
-    > ```
-
 - `teanaps.nlp.Processing.get_token_position(sentence, tag_list)` [[Top]](https://github.com/fingeredman/teanaps/wiki/NLP#teanaps-api-documentation)
   - 문장의 띄어쓰기 오류를 보정하고 그 결과를 반환합니다.
   - Parameters
@@ -777,11 +919,12 @@
     > If it is to be, it is up to me.
     > ```
 
-- `teanaps.nlp.Processing.masking(sentence, replace_char="*", ner_tag_list=[], model_path="")` [[Top]](https://github.com/fingeredman/teanaps/wiki/NLP#teanaps-api-documentation)
+- `teanaps.nlp.Processing.masking(sentence, replace_char="*", replace_char_pattern = "", ner_tag_list=[], model_path="")` [[Top]](https://github.com/fingeredman/teanaps/wiki/NLP#teanaps-api-documentation)
   - 문장에서 추출된 개체명을 다른 문자열로 치환하고 그 결과를 반환합니다.
   - Parameters
     - *sentence (str) : 한국어 또는 영어로 구성된 문장. 최대 128자.*
     - *replace_char (str) : 개체명을 치환할 문자열.*
+    - *replace_char_pattern (str) : 개체명을 치환할 문자열 패턴.*
     - *ner_tag_list (list) : 치환 대상 개체명 태그 리스트.*
     - *model_path (str) : 개체명 인식 모델 파일 경로.*
   - Returns
@@ -799,23 +942,35 @@
     > 제 이름은 ******이고 연락처는 ************* 입니다.
     > ```
 
+    > Python Code (in Jupyter Notebook) :
+    > ```python
+    > sentence = "제 이름은 제임스 포터이고 연락처는 010-1234-5678 입니다."
+    > replace_char_pattern = "___-**__-**__"
+    > result = pro.masking(sentence)
+    > print(result)
+    > ```
+    > Output (in Jupyter Notebook) :
+    > ```python
+    > 제 이름은 제임스 **이고 연락처는 010-**34-**78 입니다.
+    > ```
+
 - `teanaps.nlp.Processing.sentence_splitter(paragraph)` [[Top]](https://github.com/fingeredman/teanaps/wiki/NLP#teanaps-api-documentation)
-  - 문단을 문장 단위로 구분하여 리스트로 변환하고 그 결과를 반환합니다.
+  - 여러개 문장이 포함된 문단을 문장 단위로 구분하고 그 결과를 반환합니다.
   - Parameters
-    - *paragraph (str) : 한국어 또는 영어로 구성된 문단.*
+    - *paragraph (str) : 한국어 또는 영어로 구성된 문단*
   - Returns
-    - *result (list) : 문장 단위로 구분된 리스트.*
+    - *result (list) : 문단에 포함된 문장을 포함하는 리스트.*
   - Examples
 
     > Python Code (in Jupyter Notebook) :
     > ```python
-    > paragraph = "안녕하세요. TEANAPS를 다시 찾아주셨군요! 감사합니다~"
+    > paragraph = "어머나...안녕하세요. TEANAPS를 다시 찾아주셨군요!"
     > result = pro.sentence_splitter(paragraph)
     > print(result)
     > ```
     > Output (in Jupyter Notebook) :
     > ```python
-    > ['안녕하세요.', 'TEANAPS를 다시 찾아주셨군요!', '감사합니다~']
+    > ['어머나...', '안녕하세요.', 'TEANAPS를 다시 찾아주셨군요!']
     > ```
 
 ##### 2.5. `teanaps.nlp.Embedding`
