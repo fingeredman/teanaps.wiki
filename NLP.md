@@ -123,7 +123,7 @@
   - Parameters
     - *sentence (str) : 한국어 또는 영어로 구성된 문장. 최대 128자.*
   - Returns
-    - *result (str) : token_list, weight_list가 포함된 딕셔너리.*
+    - *result (str) : token_list, weight_list가 포함된 튜플.*
   - Examples
 
     > Python Code (in Jupyter Notebook) :
