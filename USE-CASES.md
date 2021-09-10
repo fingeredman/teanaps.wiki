@@ -1,7 +1,9 @@
 # `TEANAPS` Use Cases
 
 ## Journal
+- (2021.07.) _장혜지(2021). 간편결제 어플리케이션 사용자 경험요인에 관한 연구 : 금융권 & 빅테크 비교를 중심으로. 연세대학교 정보대학원._ 
 - (2021.02.) _Jung, J. H., Chung, H. I., & Lee, Z. K. (2021). An Analysis of Mobile Food Delivery App'Baemin'by Using Text Mining and ARIMA Model. 디지털콘텐츠학회논문지 (J. DCS), 22(2), 291-299._ [(Link)](http://journal.dcs.or.kr/xml/28233/28233.pdf)
+- (2020.12.) _배다은(2021). 개인 자산관리 핀테크 애플리케이션의 사용 결정요인에 관한 연구: 뱅크샐러드 사용자 대상 텍스트 마이닝 기법으로. 연세대학교 정보대학원._
 - (2020.12.) _Son, A., Shin, W., & Lee, Z. (2020). An Analysis of Key Elements for FinTech Companies Based on Text Mining: From the User's Review. The Journal of Information Systems, 29(4), 137-151._ [(Link)](https://www.koreascience.or.kr/article/JAKO202009252092422.page)
 - (2020.06.) _Lee, S. H., Kim, J., Yoon, S. H., & Kim, H. W. (2020). An Analysis on Key Factors of Mobile Fitness Application by Using Text Mining Techniques: User Experience Perspective. Journal of Information Technology Services, 19(3), 117-137._ [(Link)](https://www.koreascience.or.kr/article/JAKO202021741261139.page)
 - (2020.05.) _최윤진, 이소현, 윤상혁, & 김희웅. (2020). Joint Sentiment 토픽모델링 기반 국내 여행 불만족 요인 연구. Korea Business Review, 24(2), 121-141._ [(Link)](https://www.dbpia.co.kr/Journal/articleDetail?nodeId=NODE09348682)
