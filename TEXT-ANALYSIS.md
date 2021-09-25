@@ -799,7 +799,7 @@
   - 단어의 동시출현 관계를 네트워크 그래프로 표현합니다.
   - Parameters
     - *centrality_dict (dict) : 단어와 단어의 중심성을 포함하는 딕셔너리. `teanaps.text_analysis.CoWordCalculator.get_centrality`참고.*
-    - *mode (str) : 그래프 노드 표현방식. {"markers", "text", "markers+text"} 중 하나 입력.
+    - *mode (str) : 그래프 노드 표현방식. {"markers", "text", "markers+text"} 중 하나 입력.*
   - Returns
     - *plotly graph (graph object) : 동시출현빈도를 표현한 네트워크 그래프.*
   - Examples
