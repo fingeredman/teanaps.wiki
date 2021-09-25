@@ -795,10 +795,11 @@
     > Output (in Jupyter Notebook) :
     > ![coword_matrix](https://github.com/fingeredman/teanaps/blob/master/data/sample_image/coword_matrix.png)
 
-- `teanaps.text_analysis.CoWordCalculator.get_word_network_graph(centrality_dict)` [[Top]](https://github.com/fingeredman/teanaps/wiki/TEXT-ANALYSIS#teanaps-api-documentation)
+- `teanaps.text_analysis.CoWordCalculator.get_word_network_graph(centrality_dict, mode="markers")` [[Top]](https://github.com/fingeredman/teanaps/wiki/TEXT-ANALYSIS#teanaps-api-documentation)
   - 단어의 동시출현 관계를 네트워크 그래프로 표현합니다.
   - Parameters
     - *centrality_dict (dict) : 단어와 단어의 중심성을 포함하는 딕셔너리. `teanaps.text_analysis.CoWordCalculator.get_centrality`참고.*
+    - *mode (str) : 그래프 노드 표현방식. {"markers", "text", "markers+text"} 중 하나 입력.
   - Returns
     - *plotly graph (graph object) : 동시출현빈도를 표현한 네트워크 그래프.*
   - Examples
@@ -807,10 +808,31 @@
     > ```python
     > #node_list = ["금리", "금융", "대출", "비트코인", "부동산", "은행", "코픽스", "자산", "시장", "신탁", "그림자", "투자", "거래", "정부", "상품", "신용", "리스크"]
     > #co.calculation_co_matrix(tokenized_sentence_list, node_list=node_list)
-    > co.get_co_matrix_graph(100)
+    > #centrality_dict = co.get_centrality("d_cent")
+    > co.get_word_network_graph(centrality_dict,  mode="markers")
     > ```
     > Output (in Jupyter Notebook) :
-    > ![coword_network](https://github.com/fingeredman/teanaps/blob/master/data/sample_image/coword_network.png)
+    > ![coword_network](https://github.com/fingeredman/teanaps/blob/master/data/sample_image/word_network_markers.png)
+
+    > Python Code (in Jupyter Notebook) :
+    > ```python
+    > #node_list = ["금리", "금융", "대출", "비트코인", "부동산", "은행", "코픽스", "자산", "시장", "신탁", "그림자", "투자", "거래", "정부", "상품", "신용", "리스크"]
+    > #co.calculation_co_matrix(tokenized_sentence_list, node_list=node_list)
+    > #centrality_dict = co.get_centrality("d_cent")
+    > co.get_word_network_graph(centrality_dict,  mode="text")
+    > ```
+    > Output (in Jupyter Notebook) :
+    > ![coword_network](https://github.com/fingeredman/teanaps/blob/master/data/sample_image/word_network_text.png)
+
+    > Python Code (in Jupyter Notebook) :
+    > ```python
+    > #node_list = ["금리", "금융", "대출", "비트코인", "부동산", "은행", "코픽스", "자산", "시장", "신탁", "그림자", "투자", "거래", "정부", "상품", "신용", "리스크"]
+    > #co.calculation_co_matrix(tokenized_sentence_list, node_list=node_list)
+    > #centrality_dict = co.get_centrality("d_cent")
+    > co.get_word_network_graph(centrality_dict,  mode="markers+text")
+    > ```
+    > Output (in Jupyter Notebook) :
+    > ![coword_network](https://github.com/fingeredman/teanaps/blob/master/data/sample_image/word_network_markers_text.png)
 
 ##### 3.5. `teanaps.text_analysis.SentimentAnalysis`
 
