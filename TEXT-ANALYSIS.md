@@ -812,7 +812,7 @@
     > co.get_word_network_graph(centrality_dict,  mode="markers")
     > ```
     > Output (in Jupyter Notebook) :
-    > ![coword_network](https://github.com/fingeredman/teanaps/blob/master/data/sample_image/word_network_markers.png)
+    > ![word_network_markers](https://github.com/fingeredman/teanaps/blob/master/data/sample_image/word_network_markers.png)
 
     > Python Code (in Jupyter Notebook) :
     > ```python
@@ -822,7 +822,7 @@
     > co.get_word_network_graph(centrality_dict,  mode="text")
     > ```
     > Output (in Jupyter Notebook) :
-    > ![coword_network](https://github.com/fingeredman/teanaps/blob/master/data/sample_image/word_network_text.png)
+    > ![word_network_text](https://github.com/fingeredman/teanaps/blob/master/data/sample_image/word_network_text.png)
 
     > Python Code (in Jupyter Notebook) :
     > ```python
@@ -832,7 +832,7 @@
     > co.get_word_network_graph(centrality_dict,  mode="markers+text")
     > ```
     > Output (in Jupyter Notebook) :
-    > ![coword_network](https://github.com/fingeredman/teanaps/blob/master/data/sample_image/word_network_markers_text.png)
+    > ![word_network_markers_text](https://github.com/fingeredman/teanaps/blob/master/data/sample_image/word_network_markers_text.png)
 
 ##### 3.5. `teanaps.text_analysis.SentimentAnalysis`
 
