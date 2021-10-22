@@ -274,7 +274,8 @@
     > ![visualization_sentence_attention_pn](https://github.com/fingeredman/teanaps/blob/master/data/sample_image/visualization_sentence_attention_pn.png)
 
 - `teanaps.visualization.Textvisualizer.draw_wordcloud(data_meta, graph_meta)` [[Top]](https://github.com/fingeredman/teanaps/wiki/VISUALIZATION#teanaps-api-documentation)
-  - 단어와 그 가중치를 바탕으로 생성된 워드클라우드 이미지를 출력합니다.
+  - 단어와 그 가중치를 바탕으로 생성된 워드클라우드 이미지를 출력합니다. 
+  - `graph_meta`의 `mask_path`에 이미지 경로를 추가하면 원하는 모양/색상의 워드클라우드를 생성할 수 있습니다.
   - Parameters
     - *data_meta (dict) : 그래프에 표현할 데이터 딕셔너리. Examples 참고.*
     - *graph_meta (dict) : 그래프 속성을 정의한 딕셔너리. Examples 참고.*
@@ -310,7 +311,8 @@
     >     "min_font_size": 10,
     >     "max_font_size": 500,
     >     "margin": 10,
-    >     "background_color": "white"
+    >     "background_color": "white",
+    >     "mask_path": None
     > }
     > 
     > tv.draw_wordcloud(data_meta, graph_meta)
