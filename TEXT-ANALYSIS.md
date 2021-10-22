@@ -257,10 +257,11 @@
     > Output (in Jupyter Notebook) :
     > ![tfidf_histogram](https://github.com/fingeredman/teanaps/blob/master/data/sample_image/tfidf_histogram.png)
 
-- `teanaps.text_analysis.TfidfCalculator.get_wordcloud(weight_dict)` [[Top]](https://github.com/fingeredman/teanaps/wiki/TEXT-ANALYSIS#teanaps-api-documentation)
+- `teanaps.text_analysis.TfidfCalculator.get_wordcloud(weight_dict, mask_path=None)` [[Top]](https://github.com/fingeredman/teanaps/wiki/TEXT-ANALYSIS#teanaps-api-documentation)
   - 단어의 TF, TF-IDF 값을 표현한 워드클라우드를 반환합니다.
   - Parameters
     - *weight_dict (dict) : TF, TF-IDF 값을 저장한 딕셔너리. `teanaps.text_analysis.TfidfCalculator.get_tf_dict()`, `teanaps.text_analysis.TfidfCalculator.get_tfidf_dict()` 참고.*
+    - *mask_path (str) : 워드클라우드 모양/생상을 변경할 샘플 배경이미지 파일 경로. 이미지 파일은 `PNG(*.png)` 또는 `JPEG(*.jpeg)` 형식 지원.*
   - Returns
     - *figure (matplotlib.pyplot.plt) : 워드클리우드.*
   - Examples
