@@ -189,6 +189,7 @@
 - Korean Sentence Splitter [(Link)](https://github.com/hyunwoongko/kss?fbclid=IwAR2G4Ym3OwQOeouTokpjTMXo49vpZGuF5mYS7GUsmTSpKehXvDrCqSj-Zhk#korean-sentence-splitter) 
 
 ## Release history
+> 2021.08.14. `teanaps v0.9.611` 업데이트  
 > 2021.08.14. `teanaps v0.9.610` 업데이트  
 > 2021.05.08. `teanaps v0.9.600` 업데이트  
 > 2021.04.11. `teanaps v0.9.500` 업데이트  
@@ -212,6 +213,7 @@
 > 2019.07.12. `teanaps v0.1.100` 업데이트   
 
 ## Update History
+> 2021.10.24. Wiki 업데이트  
 > 2021.08.28. Wiki 업데이트  
 > 2021.08.21. Wiki 업로드  
 > 2021.07.31. `Documentation` 업데이트  
