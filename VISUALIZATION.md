@@ -320,12 +320,17 @@
     > Output (in Jupyter Notebook) :
     > ![visualization_wordcloud](https://github.com/fingeredman/teanaps/blob/master/data/sample_image/visualization_wordcloud.png)
 
-- `teanaps.visualization.Textvisualizer.draw_network(data_meta, graph_meta, mode="text+markers")` [[Top]](https://github.com/fingeredman/teanaps/wiki/VISUALIZATION#teanaps-api-documentation)
+- `teanaps.visualization.Textvisualizer.draw_network(data_meta, graph_meta, mode="text+markers", centrality_th=0.5, ego_node_list=[], node_size_rate=10, edge_width_rate=10, text_size_rate=10)` [[Top]](https://github.com/fingeredman/teanaps/wiki/VISUALIZATION#teanaps-api-documentation)
   - 단어와 그 가중치, 그리고 순서쌍을 바탕으로 생성된 네트워크 이미지를 출력합니다.
   - Parameters
     - *data_meta (dict) : 그래프에 표현할 데이터 딕셔너리. Examples 참고.*
     - *graph_meta (dict) : 그래프 속성을 정의한 딕셔너리. Examples 참고.*
-    - * mode (str) : 그래프에서 노드를 표현하는 옵션, {"text+markers", "markers", "text"} 중 하나 입력. Examples 참고.*
+    - *mode (str) : 그래프에서 노드를 표현하는 옵션, {"text+markers", "markers", "text"} 중 하나 입력. Examples 참고.*
+    - *centrality_th (float) : 노드 필터링 기준 중심성 수치. 입력한 값 이상의 중심성을 가진 노드만 그래프에 표현됨.*
+    - *ego_node_list (list) : 에고 네트워크를 생성할 중심노드 리스트. 입력된 노드와 직접 연결된 노드만 그래프에 표현됨.*
+    - *node_size_rate (int) : 노드 사이즈 표현 가중치. 수치가 높을수록 노드의 크기가 크게 표현됨.*
+    - *edge_width_rate (int) : 엣지 두께 표현 가중치. 수치가 높을수록 엣지의 두께가 가늘게 표현됨.*
+    - *text_size_rate (int) : 텍스트 레이블 크기 표현 가중치. 수치가 높을수록 텍스트 레이블 크기가 작게 표현됨.*
   - Returns
     - *plotly graph (graph object) : 네트워크 그래프.*
   - Examples
