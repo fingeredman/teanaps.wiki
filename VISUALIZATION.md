@@ -339,8 +339,8 @@
     > ```python
     > data_meta = {
     >     "node_list": ["a", "b", "c", "d", "e", "f"],
-    >     "edge_list": [("a", "b", None), ("c", "d", None), ("a", "c", None), ("b", "d", None),
-    >                   ("a", "f", None), ("a", "e", None), ("e", "d", None), ("d", "f", None)],
+    >     "edge_list": [("a", "b", 1), ("c", "d", 10), ("a", "c", 15), ("b", "d", 1),
+    >                   ("a", "f", 20), ("a", "e", 5), ("e", "d", 1), ("d", "f", 5)],
     >     "weight_dict": {
     >         "a": 4,
     >         "b": 2,
@@ -358,7 +358,7 @@
     >     "weight_name": "Weight",
     > }
     > 
-    > tv.draw_network(data_meta, graph_meta)
+    > tv.draw_network(data_meta, graph_meta, mode="text+markers", node_size_rate=7, edge_width_rate=5)
     > ```
     > Output (in Jupyter Notebook) :
     > ![visualization_network](https://github.com/fingeredman/teanaps/blob/master/data/sample_image/visualization_network.png)
