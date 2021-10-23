@@ -796,11 +796,15 @@
     > Output (in Jupyter Notebook) :
     > ![coword_matrix](https://github.com/fingeredman/teanaps/blob/master/data/sample_image/coword_matrix.png)
 
-- `teanaps.text_analysis.CoWordCalculator.get_word_network_graph(centrality_dict, mode="markers")` [[Top]](https://github.com/fingeredman/teanaps/wiki/TEXT-ANALYSIS#teanaps-api-documentation)
+- `teanaps.text_analysis.CoWordCalculator.get_word_network_graph(centrality_dict, mode="markers", centrality_th=0.5, ego_node_list=[], node_size_rate=100, edge_width_rate=10)` [[Top]](https://github.com/fingeredman/teanaps/wiki/TEXT-ANALYSIS#teanaps-api-documentation)
   - 단어의 동시출현 관계를 네트워크 그래프로 표현합니다.
   - Parameters
     - *centrality_dict (dict) : 단어와 단어의 중심성을 포함하는 딕셔너리. `teanaps.text_analysis.CoWordCalculator.get_centrality`참고.*
     - *mode (str) : 그래프 노드 표현방식. {"markers", "text", "markers+text"} 중 하나 입력.*
+    - *centrality_th (str) : 노드 필터링 기준 중심성 수치. 입력한 값 이상의 중심성을 가진 노드만 그래프에 표현됨.*
+    - *ego_node_list (str) : 에고 네트워크를 생성할 중심노드 리스트. 입력된 노드와 직접 연결된 노드만 그래프에 표현됨.*
+    - *node_size_rate (str) : 노드 사이즈 표현 가중치. 수치가 높을수록 노드의 크기가 크게 표현됨.*
+    - *edge_width_rate (str) : 엣지 두께 표현 가중치. 수치가 높을수록 엣지의 두께가 가늘게 표현됨.*
   - Returns
     - *plotly graph (graph object) : 동시출현빈도를 표현한 네트워크 그래프.*
   - Examples
