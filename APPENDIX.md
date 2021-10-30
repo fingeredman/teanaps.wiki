@@ -75,10 +75,11 @@
       - `TEANAPS`의 개체명인식(NER) 기능은 <U>고유명사(인물, 장소, 상품명 등)를 인식하고 분류</U>하는 성능이 매우 뛰어납니다.
       - `TEANAPS` 개체명인식 모델 학습 결과, Validation 셋에 대해 <U>약 97.8%의 인식률</U>을 보입니다.
       - 학습데이터 도메인 제한으로 개체명 구간이 정상 인식되었으나 분류가 알수없음(UN)인 경우가 발생할 수 있습니다.
+
     - 개체명인식 모델 학습결과
       > ![validation_ner](https://github.com/fingeredman/teanaps/blob/master/data/sample_image/validation_ner.png)
 
-	- 출력 결과 샘플
+    - 출력 결과 샘플
       > **Input 1 \:**  
       > "*TEANAPS는 텍스트 마이닝을 위한 Python 패키지 입니다.*"  
       > **>>** "*<TEANAPS\:UN>는 텍스트 마이닝을 위한 <Python\:UN> 패키지 입니다.*"  
@@ -103,6 +104,15 @@
       > "*충청북도 청주는 교육의 도시입니다.*"  
       > **>>** "*<충청북도\:LC> <청주\:LC>는 교육의 도시입니다.*"  
       > ![validation_ner_ex5](https://github.com/fingeredman/teanaps/blob/master/data/sample_image/validation_ner_ex5.png)
+
+- 감성분석
+
+    - 특징
+      - `TEANAPS`의 감성분석 기능은 <U>문장의 감성수준을 긍정, 중립, 부정으로 분류</U>합니다.
+      - `TEANAPS` 감성분석 모델 학습 결과, 총 5만개 리뷰 평점기반 긍부정 평가 데이터에 대해 <U>89.81%의 인식률</U>을 보입니다.
+      - 본 감성분석 모델은 다양한 온라인 평점 데이터를 기반으로 하여, 넓은 도메인 영역에 대해 커버 가능하며 오픈 도메인 감성분석기 기준 높은 성능을 보입니다.
+
+    - 출력 결과 샘플 확인하기 [(Link)](https://github.com/fingeredman/teanaps/wiki/TEXT-ANALYSIS#35-teanapstext_analysissentimentanalysis)
 
 ## `TEANAPS` 형태소 품사태그표
 - `TEANAPS` 형태소 분석기의 형태소 품사태그는 `세종말뭉치 품사태그`를 기본으로 하여 아래와 같이 통일하여 사용합니다.  
