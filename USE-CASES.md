@@ -1,7 +1,7 @@
 # `TEANAPS` Use Cases
 
 ## Journal
-- (2021.07.) _장혜지. (2021). 간편결제 어플리케이션 사용자 경험요인에 관한 연구 : 금융권 & 빅테크 비교를 중심으로. 연세대학교._  [(Link)](http://www.riss.kr/search/detail/DetailView.do?p_mat_type=be54d9b8bc7cdb09&control_no=93712841d91bda8bffe0bdc3ef48d419&outLink=K)
+- (2021.07.) _장혜지. (2021). 간편결제 어플리케이션 사용자 경험요인에 관한 연구 : 금융권 & 빅테크 비교를 중심으로. 연세대학교._ [(Link)](http://www.riss.kr/search/detail/DetailView.do?p_mat_type=be54d9b8bc7cdb09&control_no=93712841d91bda8bffe0bdc3ef48d419&outLink=K)
 - (2021.02.) _Jung, J. H., Chung, H. I., & Lee, Z. K. (2021). An Analysis of Mobile Food Delivery App'Baemin'by Using Text Mining and ARIMA Model. 디지털콘텐츠학회논문지 (J. DCS), 22(2), 291-299._ [(Link)](http://journal.dcs.or.kr/xml/28233/28233.pdf)
 - (2020.12.) _배다은. (2021). 개인 자산관리 핀테크 애플리케이션의 사용 결정요인에 관한 연구: 뱅크샐러드 사용자 대상 텍스트 마이닝 기법으로. 연세대학교._ [(Link)](http://www.riss.kr/search/detail/DetailView.do?p_mat_type=be54d9b8bc7cdb09&control_no=1f5915ae86c90d16ffe0bdc3ef48d419&outLink=K)
 - (2020.12.) _Son, A., Shin, W., & Lee, Z. (2020). An Analysis of Key Elements for FinTech Companies Based on Text Mining: From the User's Review. The Journal of Information Systems, 29(4), 137-151._ [(Link)](https://www.koreascience.or.kr/article/JAKO202009252092422.page)
@@ -22,14 +22,14 @@
   - `Slack` 메신저 연동 해외축구 이슈 알리미 구현
 
 - (2020) 연세대학교 정보대학원 일반과정 <텍스트 마이닝: 비정형 데이터 분석> 
-  - _텍스트마이닝 기법과 ARIMA 모델을 활용한 '배달의 민족' 앱 리뷰 주제 분류 및 이상치 탐지_
+  - _텍스트마이닝 기법과 ARIMA 모델을 활용한 '배달의 민족' 앱 리뷰 주제 분류 및 이상치 탐지_ [(Link)](http://journal.dcs.or.kr/xml/28233/28233.pdf)
   - _코로나-19로 인한 심리방역 현황 및 향후 대응방안을 위한 제언_
   - _뱅샐과 토스의 사용자는 무슨 생각을 할까?_
   - _재테크 관련 소셜데이터 분석을 통한 사회 초년생의 금융 생활 분석_
   - _플랫폼 별 콘텐츠 댓글 소비 행태 비교_
   - _소비자 리뷰와 휴대폰 판매량 간의 비교연구_
   - _웹툰 아마추어 작가의 게시글 분석_
-  - _토픽모델링 & 감성분석을 통한 간편걸제 앱 서비스 비교분석: Big-bank vs. Big-tech 중심으로_
+  - _토픽모델링 & 감성분석을 통한 간편걸제 앱 서비스 비교분석: Big-bank vs. Big-tech 중심으로_ [(Link 1)](http://www.riss.kr/search/detail/DetailView.do?p_mat_type=be54d9b8bc7cdb09&control_no=93712841d91bda8bffe0bdc3ef48d419&outLink=K) / [(Link 2)](http://www.riss.kr/search/detail/DetailView.do?p_mat_type=be54d9b8bc7cdb09&control_no=1f5915ae86c90d16ffe0bdc3ef48d419&outLink=K)
 
 - (2020) 롯데칠성 데이터분석 아카데미 Application Part <비정형 데이터 분석>
   - _일본 불매 관련 비정형 데이터 분석을 통한 당사 제품군 판매 영향력 분석_
