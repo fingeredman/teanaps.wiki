@@ -14,7 +14,7 @@ Contents
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [News Article Scrapper](https://github.com/fingeredman/teanaps/wiki/NEWS--SCRAPPER#teanaps-news-article-scrapper)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [AppStore Review Scrapper](https://github.com/fingeredman/teanaps/wiki/APPSTORE-REVIEW-SCRAPPER#teanaps-appstore-review-scrapper)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [PlayStore Review Scrapper](https://github.com/fingeredman/teanaps/wiki/PLAYSTORE--REVIEW-SCRAPPER#teanaps-playstore-review-scrapper)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ Naver Cafe Scrapper (TBU)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [Naver Cafe Scrapper](https://github.com/fingeredman/teanaps/wiki/CAFE-POST-SCRAPPER#teanaps-naver-cafe-post-scrapper)  
 
 ◥&nbsp;&nbsp;**API DOCUMENTATION**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;● [Architecture](https://github.com/fingeredman/teanaps/wiki/ARCHITECTURE#teanaps-api-documentation)  
