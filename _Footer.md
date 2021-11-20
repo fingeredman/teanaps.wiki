@@ -5,4 +5,4 @@
 - 강의, 저작권, 출판, 특허, 공동저자에 관련해서는 문의 바랍니다.
 - **Contact : ADMIN(admin@teanaps.com)**
 ---
-| Github : http://teanaps.com | ⓒ 2021. TEANAPS all rights reserved. | 상표 등록번호 : 제 40-1795866 호 |
+| Github : http://teanaps.com | E-mail : admin@teanaps.com | ⓒ 2021. TEANAPS all rights reserved. | 상표 등록번호 : 제 40-1795866 호 |
