@@ -10,11 +10,11 @@ Contents
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [Requirements](https://github.com/fingeredman/teanaps/wiki/INSTALL-GUIDE#requirements)  
 
 ◥&nbsp;&nbsp;**WEB SCRAPPER**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [Movie Review Scrapper](https://github.com/fingeredman/teanaps/wiki/MOVIE-REVIEW-SCRAPPER#teanaps-movie-review-scrapper)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [News Article Scrapper](https://github.com/fingeredman/teanaps/wiki/NEWS--SCRAPPER#teanaps-news-article-scrapper)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [AppStore Review Scrapper](https://github.com/fingeredman/teanaps/wiki/APPSTORE-REVIEW-SCRAPPER#teanaps-appstore-review-scrapper)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [PlayStore Review Scrapper](https://github.com/fingeredman/teanaps/wiki/PLAYSTORE--REVIEW-SCRAPPER#teanaps-playstore-review-scrapper)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [Naver Cafe Scrapper](https://github.com/fingeredman/teanaps/wiki/CAFE-POST-SCRAPPER#teanaps-naver-cafe-post-scrapper)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [Movie Review Scrapper](https://github.com/fingeredman/teanaps-web-scraper/blob/main/movie_comment_scraper/teanaps_web_scraper_guide-moive_comment_scraper.md#teanaps-movie-review-scraper)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [News Article Scrapper](https://github.com/fingeredman/teanaps-web-scraper/blob/main/news_scraper/teanaps_web_scraper_guide-news_scraper.md#teanaps-news-article-scraper)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [AppStore Review Scrapper](https://github.com/fingeredman/teanaps-web-scraper/blob/main/appstore_review_scraper/teanaps_web_scraper_guide-appstore_review_scraper.md#teanaps-appstore-review-scraper)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [PlayStore Review Scrapper](https://github.com/fingeredman/teanaps-web-scraper/blob/main/playstore_review_scraper/teanaps_web_scraper_guide-playstore_review_scraper.md#teanaps-playstore-review-scraper)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [Naver Cafe Scrapper](https://github.com/fingeredman/teanaps-web-scraper/blob/main/cafe_post_scraper/teanaps_web_scraper_guide-cafe_post_scraper.md#teanaps-naver-cafe-post-scraper)  
 
 ◥&nbsp;&nbsp;**API DOCUMENTATION**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;● [Architecture](https://github.com/fingeredman/teanaps/wiki/ARCHITECTURE#teanaps-api-documentation)  
