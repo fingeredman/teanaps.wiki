@@ -34,7 +34,7 @@
 - [Wordcloud](https://pypi.org/project/wordcloud/) - *pip install wordcloud*
 - [xlwt](https://pypi.org/project/xlwt/) - *pip install xlwt*
 - [KoNLPy](http://konlpy.org/en/latest/#getting-started) - *pip install konlpy==0.5.1*
-  > - Jpype 버전확인 및 JAVA JDK 설치, 환경변수 세팅 필수 ([LINK](https://velog.io/@soo-im/konlpy-%EC%84%A4%EC%B9%98-%EC%97%90%EB%9F%AC-%ED%95%B4%EA%B2%B0%EC%B1%85-%EC%95%84%EB%82%98%EC%BD%98%EB%8B%A4-JPYPE))
+  - Jpype 버전확인 및 JAVA JDK 설치, 환경변수 세팅 필수 ([LINK](https://velog.io/@soo-im/konlpy-%EC%84%A4%EC%B9%98-%EC%97%90%EB%9F%AC-%ED%95%B4%EA%B2%B0%EC%B1%85-%EC%95%84%EB%82%98%EC%BD%98%EB%8B%A4-JPYPE))
 - [newspaper](https://pypi.org/project/newspaper3k/) - *pip install newspaper3k*
 - [sumy](https://pypi.org/project/sumy/) - *pip install sumy*
 - [SoyNLP](https://github.com/lovit/soynlp) - *pip install soynlp*
