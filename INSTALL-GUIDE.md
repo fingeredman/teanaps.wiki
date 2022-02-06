@@ -44,6 +44,7 @@
 - [GluonNLP](https://pypi.org/project/gluonnlp/) - *pip install gluonnlp*
 - [pytorch-pretrained-bert](https://pypi.org/project/pytorch-pretrained-bert/) - *pip install pytorch-pretrained-bert*
 - [mxnet](https://pypi.org/project/mxnet/) - *pip install --upgrade mxnet>=1.5.0*
+  - M1 Mac 사용자의 경우 링크 참조하여 별도설치 필요함 ([LINK](https://mxnet.apache.org/versions/1.9.0/get_started/osx_setup.html))
 - [iGraph](https://pypi.org/project/igraph-python/) - *pip install python-igraph*
 - [pdfminer](https://pypi.org/project/pdfminer/) - *pip install pdfminer*
 - [docx2txt](https://pypi.org/project/docx2txt/) - *pip install docx2txt*
