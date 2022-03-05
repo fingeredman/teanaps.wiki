@@ -10,6 +10,10 @@
   - 사용목적 : "~ 분석/구축 프로젝트" 수행시 감성분석 활용 등
   - 개인정보수집 및 정보활용 동의여부 : Y/N
 
+    > Notes :  
+    > - `TEANAPS` OPEN API의 ACCESS TOKEN은 `TEANAPS` Python 라이브러리 사용과는 무관합니다. 
+    > - `TEANAPS` Python 라이브러리는 승인없이 무료로 사용 가능합니다.
+
 ## `TEANAPS` OPEN API 리스트
 
 > `TEANAPS` OPEN API는 `TEANAPS`에서 지원하는 텍스트 분석 기능을 REST API로 제공합니다. 모든 API는 비로그인 방식의 OPEN API로, 호출시 관리자 문의를 통해 발급받은 `ACCESS TOKEN`을 BODY에 포함해 전송해주셔야 합니다. 
