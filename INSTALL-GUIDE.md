@@ -22,7 +22,7 @@
 4. [Requirements](https://github.com/fingeredman/teanaps/wiki/INSTALL-GUIDE#requirements) 라이브러리 설치 - 위에서 아래 순으로 설치 권장
 5. TEANAPS 라이브러리 [다운로드](https://github.com/fingeredman/teanaps/archive/refs/heads/master.zip)
 6. 다운로드 파일 압축해제 후 폴더명을 `teanaps-master`에서 `teanaps`로 변경
-7. 이름 변경된 `teanaps` 폴더를 분석할 Jupyter Notebook 파일과 같은 폴더 경로로 이동
+7. 이름 변경된 `teanaps` 폴더를 분석할 `Jupyter Notebook` 파일과 같은 폴더 경로로 이동
    - 또는 환경변수 지정된 폴더로 이동
 
 ### Requirements
