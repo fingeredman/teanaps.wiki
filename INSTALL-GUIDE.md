@@ -17,7 +17,7 @@
 
 ### Requirements
 - [Python Anaconda 3.x](https://www.anaconda.com/products/individual)
-- [PyTorch](https://pytorch.org/) - *conda install pytorch*
+- [PyTorch](https://pytorch.org/) - *conda install pytorch=1.6.0*
 - [Gensim](https://pypi.org/project/gensim/) - *pip install gensim==3.8.3*
 - [NLTK](https://www.nltk.org/install.html) - *pip install nltk*
 
