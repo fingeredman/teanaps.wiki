@@ -27,6 +27,7 @@
   > nltk.download('punkt')
   > nltk.download('averaged_perceptron_tagger')
   > nltk.download('wordnet')
+  > nltk.download('omw-1.4')
   > ```
 
 - [Plotly](https://plot.ly/python/getting-started/) - *pip install plotly==2.7.0*
