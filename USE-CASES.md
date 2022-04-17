@@ -12,6 +12,8 @@
 - (2020.04.) _우유란, 이중정, & 이소현. (2020). 이커머스 유료회원제 가입자/비가입자 주요 이슈 비교: 텍스트마이닝 기법 활용. 인터넷전자상거래연구, 20(2), 107-125._ [(Link)](https://www.dbpia.co.kr/Journal/articleDetail?nodeId=NODE09332620)
 
 ## Project
+- (2022)제 20대 대선 후보 정책•공약 시각화 경진대회: 토론회가 메인이죠! [(Link)](https://dacon.io/competitions/official/235891/codeshare/4767?page=1&dtype=recent)
+
 - (2021) 연세대학교 정보대학원 일반과정 <텍스트 마이닝: 비정형 데이터 분석> 
   - _앱 사용자 리뷰 분석을 통한 모바일 뱅킹 서비스 긍정 부정 이슈 연구_  
   - _How to identify important topics related to calling in psychology using topic modeling/network analysis_  
