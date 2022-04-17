@@ -1,6 +1,7 @@
 # `TEANAPS` Use Cases
 
 ## Journal
+- (2022.03.) _Kim, S., Lee, J., Yoon, S. H., & Kim, H. W. (2022). How can we achieve better e-Learning success in the new normal?. Internet Research._ [(Link)](https://www.emerald.com/insight/content/doi/10.1108/INTR-05-2021-0310/full/html)
 - (2021.12.) _김소담, 전병진 and 이소현. (2021). 악플의 원인 및 피해 관련 주요 요인 분석: 혼합 방법론 접근. 인터넷전자상거래연구, 21(6), 151-170._ [(Link)](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002793519)
 - (2021.07.) _장혜지. (2021). 간편결제 어플리케이션 사용자 경험요인에 관한 연구 : 금융권 & 빅테크 비교를 중심으로. 연세대학교._ [(Link)](http://www.riss.kr/search/detail/DetailView.do?p_mat_type=be54d9b8bc7cdb09&control_no=93712841d91bda8bffe0bdc3ef48d419&outLink=K)
 - (2021.02.) _Jung, J. H., Chung, H. I., & Lee, Z. K. (2021). An Analysis of Mobile Food Delivery App'Baemin'by Using Text Mining and ARIMA Model. 디지털콘텐츠학회논문지 (J. DCS), 22(2), 291-299._ [(Link)](http://journal.dcs.or.kr/xml/28233/28233.pdf)
