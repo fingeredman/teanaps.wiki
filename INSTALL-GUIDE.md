@@ -27,6 +27,13 @@
   > docker run -it -p 8888:8888 --name teanaps-ubuntu fingeredman/teanaps-ubuntu:latest
   > ```
 
+  #### 컨테이너 시작 및 컨테이너 접속
+  > Windows CMD or macOS Terminal :
+  > ```bash
+  > docker start teanaps-ubuntu
+  > docker attach teanaps-ubuntu
+  > ```
+
   #### 컨테이너 내 `Jupyter Notebook` 실행
   > Windows CMD or macOS Terminal :
   > ```bash
