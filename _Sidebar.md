@@ -7,7 +7,7 @@ Contents
 
 ◥&nbsp;&nbsp;**INSTALL GUIDE**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [Quick Start with Google Colab](https://github.com/fingeredman/teanaps/wiki/INSTALL-GUIDE#quick-start-for-google-colabotory)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [Docker for Everyone](https://github.com/fingeredman/teanaps/wiki/INSTALL-GUIDE#quick-start-for-google-colabotory)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [Docker for Everyone](https://github.com/fingeredman/teanaps/wiki/INSTALL-GUIDE#docker-for-everyone)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [Requirements](https://github.com/fingeredman/teanaps/wiki/INSTALL-GUIDE#requirements)  
 
 ◥&nbsp;&nbsp;**WEB SCRAPPER**  
