@@ -153,7 +153,7 @@
     > ner.draw_sentence_weight(sentence)
     > ```
     > Output (in Jupyter Notebook) :  
-    > ![ner_weight](https://github.com/fingeredman/teanaps/blob/master/data/sample_image/ner_weight.png)
+    > ![ner_weight](https://raw.githubusercontent.com/fingeredman/teanaps-documents/main/data/sample_image/ner_weight.png)
 
 - `teanaps.nlp.NamedEntityRecognizer.draw_weight(sentence)` [[Top]](https://github.com/fingeredman/teanaps/wiki/NLP#teanaps-api-documentation)
   - 문장에서 개체로 인식된 형태소에 대한 가중치를 히스토그램으로 출력합니다.
@@ -169,7 +169,7 @@
     > ner.draw_weight(sentence)
     > ```
     > Output (in Jupyter Notebook) :  
-    > ![ner_weight_histogram](https://github.com/fingeredman/teanaps/blob/master/data/sample_image/ner_weight_histogram.png)
+    > ![ner_weight_histogram](https://raw.githubusercontent.com/fingeredman/teanaps-documents/main/data/sample_image/ner_weight_histogram.png)
 
 ##### 2.3. `teanaps.nlp.SyntaxAnalyzer`
 
@@ -270,7 +270,7 @@
     > sa.draw_sentence_tree(sentence, label_list, edge_list)
     > ```
     > Output (in Jupyter Notebook) :  
-    > ![sa_sentence_tree](https://github.com/fingeredman/teanaps/blob/master/data/sample_image/sa_sentence_tree.png)
+    > ![sa_sentence_tree](https://raw.githubusercontent.com/fingeredman/teanaps-documents/main/data/sample_image/sa_sentence_tree.png)
 
 ##### 2.4. `teanaps.nlp.Processing`
 
