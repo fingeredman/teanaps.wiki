@@ -255,7 +255,7 @@
     > tfidf.draw_tfidf(100)
     > ```
     > Output (in Jupyter Notebook) :
-    > ![tfidf_histogram](https://github.com/fingeredman/teanaps/blob/master/data/sample_image/tfidf_histogram.png)
+    > ![tfidf_histogram](https://raw.githubusercontent.com/fingeredman/teanaps-documents/main/data/sample_image/tfidf_histogram.png)
 
 - `teanaps.text_analysis.TfidfCalculator.get_wordcloud(weight_dict, mask_path=None)` [[Top]](https://github.com/fingeredman/teanaps/wiki/TEXT-ANALYSIS#teanaps-api-documentation)
   - 단어의 TF, TF-IDF 값을 표현한 워드클라우드를 반환합니다.
@@ -274,7 +274,7 @@
     > tfidf.get_wordcloud(result)
     > ```
     > Output (in Jupyter Notebook) :
-    > ![tfidf_wordcloud](https://github.com/fingeredman/teanaps/blob/master/data/sample_image/tfidf_wordcloud.png)
+    > ![tfidf_wordcloud](https://raw.githubusercontent.com/fingeredman/teanaps-documents/main/data/sample_image/tfidf_wordcloud.png)
 
 ##### 3.2. `teanaps.text_analysis.DocumentClustering`
 
@@ -365,7 +365,7 @@
     > dc.get_kmeans_inertia_transition_graph(inertia_list)
     > ```
     > Output (in Jupyter Notebook) :
-    > ![clustering_inertia_line_graph](https://github.com/fingeredman/teanaps/blob/master/data/sample_image/clustering_inertia_line_graph.png)
+    > ![clustering_inertia_line_graph](https://raw.githubusercontent.com/fingeredman/teanaps-documents/main/data/sample_image/clustering_inertia_line_graph.png)
 
 - `teanaps.text_analysis.DocumentClustering.get_tfidf_tsne(document_list, predict_list, df_article)` [[Top]](https://github.com/fingeredman/teanaps/wiki/TEXT-ANALYSIS#teanaps-api-documentation)
   - 각 문서의 레이블과 군집, 그리고 문서를 TF-IDF 임베딩하여 차원축소한 2차원 좌표를 포함하는 DataFrame을 반환합니다.
@@ -406,14 +406,14 @@
     > dc. get_cluster_graph(df_result, "predict")
     > ```
     > Output (in Jupyter Notebook) :
-    > ![clustering_predict_scatter](https://github.com/fingeredman/teanaps/blob/master/data/sample_image/clustering_predict_scatter.png)
+    > ![clustering_predict_scatter](https://raw.githubusercontent.com/fingeredman/teanaps-documents/main/data/sample_image/clustering_predict_scatter.png)
 
     > Python Code (in Jupyter Notebook) :
     > ```python
     > dc. get_cluster_graph(df_result, "label")
     > ```
     > Output (in Jupyter Notebook) :
-    > ![clustering_label_scatter](https://github.com/fingeredman/teanaps/blob/master/data/sample_image/clustering_label_scatter.png)
+    > ![clustering_label_scatter](https://raw.githubusercontent.com/fingeredman/teanaps-documents/main/data/sample_image/clustering_label_scatter.png)
 
 - `teanaps.text_analysis.DocumentClustering.get_silhouette_score2(document_list, df_result)` [[Top]](https://github.com/fingeredman/teanaps/wiki/TEXT-ANALYSIS#teanaps-api-documentation)
   - 군집화 결과에 대한 실루엣 스코어를 계산하고 그 결과를 반환합니다.
@@ -449,7 +449,7 @@
     > dc.get_silhouette_graph2(tokenized_sentence_list, df_result)
     > ```
     > Output (in Jupyter Notebook) :
-    > ![clustering_silhouette_graph](https://github.com/fingeredman/teanaps/blob/master/data/sample_image/clustering_silhouette_graph.png)
+    > ![clustering_silhouette_graph](https://raw.githubusercontent.com/fingeredman/teanaps-documents/main/data/sample_image/clustering_silhouette_graph.png)
 
 - `teanaps.text_analysis.DocumentClustering.get_pair_wize_matrix(document_list)` [[Top]](https://github.com/fingeredman/teanaps/wiki/TEXT-ANALYSIS#teanaps-api-documentation)
   - 각 문서간의 유사도를 매트릭스로 표현한 그래프를 반환합니다.
@@ -464,7 +464,7 @@
     > dc.get_pair_wize_matrix(tokenized_sentence_list)
     > ```
     > Output (in Jupyter Notebook) :
-    > ![clustering_pair_wize_matrix](https://github.com/fingeredman/teanaps/blob/master/data/sample_image/clustering_pair_wize_matrix.png)
+    > ![clustering_pair_wize_matrix](https://raw.githubusercontent.com/fingeredman/teanaps-documents/main/data/sample_image/clustering_pair_wize_matrix.png)
 
 ##### 3.3. `teanaps.text_analysis.TopicClustering`
 
@@ -564,7 +564,7 @@
     > tc.display_model_result(model)
     > ```
     > Output (in Jupyter Notebook) :
-    > ![topic_clustering_lda_vis](https://github.com/fingeredman/teanaps/blob/master/data/sample_image/topic_clustering_lda_vis.png)
+    > ![topic_clustering_lda_vis](https://raw.githubusercontent.com/fingeredman/teanaps-documents/main/data/sample_image/topic_clustering_lda_vis.png)
 
 - `teanaps.text_analysis.TopicClustering.get_topics_sentences(document_list)` [[Top]](https://github.com/fingeredman/teanaps/wiki/TEXT-ANALYSIS#teanaps-api-documentation)
   - 주제 군집화 결과에 대해 각 주제에 해당하는 문서를 찾아내고 그 결과를 반환합니다.
@@ -600,7 +600,7 @@
     > tc.get_model_validation_graph("lda", tokenized_sentence_list, 10)
     > ```
     > Output (in Jupyter Notebook) :
-    > ![topic_clustering_find_topic_count](https://github.com/fingeredman/teanaps/blob/master/data/sample_image/topic_clustering_find_topic_count.png)
+    > ![topic_clustering_find_topic_count](https://raw.githubusercontent.com/fingeredman/teanaps-documents/main/data/sample_image/topic_clustering_find_topic_count.png)
 
 - `teanaps.text_analysis.sequence_lda_topic_modeling(document_list, time_slice, topic_count)` [[Top]](https://github.com/fingeredman/teanaps/wiki/TEXT-ANALYSIS#teanaps-api-documentation)
   - 문서에서 N개의 주제에 대해 각 군집의 기간별 변화 추이를 계산하고 그 결과를 반환합니다.
@@ -648,7 +648,7 @@
     > tc.get_sequence_topic_graph()
     > ```
     > Output (in Jupyter Notebook) :
-    > ![topic_clustering_topic_trend](https://github.com/fingeredman/teanaps/blob/master/data/sample_image/topic_clustering_topic_trend.png)
+    > ![topic_clustering_topic_trend](https://raw.githubusercontent.com/fingeredman/teanaps-documents/main/data/sample_image/topic_clustering_topic_trend.png)
 
 ##### 3.4. `teanaps.text_analysis.CoWordCalculator`
 
@@ -794,7 +794,7 @@
     > co.get_co_matrix_graph(max_count)
     > ```
     > Output (in Jupyter Notebook) :
-    > ![coword_matrix](https://github.com/fingeredman/teanaps/blob/master/data/sample_image/coword_matrix.png)
+    > ![coword_matrix](https://raw.githubusercontent.com/fingeredman/teanaps-documents/main/data/sample_image/coword_matrix.png)
 
 - `teanaps.text_analysis.CoWordCalculator.get_word_network_graph(centrality_dict, mode="markers", centrality_th=0.5, ego_node_list=[], node_size_rate=10, edge_width_rate=10, text_size_rate=10)` [[Top]](https://github.com/fingeredman/teanaps/wiki/TEXT-ANALYSIS#teanaps-api-documentation)
   - 단어의 동시출현 관계를 네트워크 그래프로 표현합니다.
@@ -818,7 +818,7 @@
     > co.get_word_network_graph(centrality_dict,  mode="markers")
     > ```
     > Output (in Jupyter Notebook) :
-    > ![word_network_markers](https://github.com/fingeredman/teanaps/blob/master/data/sample_image/word_network_markers.png)
+    > ![word_network_markers](https://raw.githubusercontent.com/fingeredman/teanaps-documents/main/data/sample_image/word_network_markers.png)
 
     > Python Code (in Jupyter Notebook) :
     > ```python
@@ -828,7 +828,7 @@
     > co.get_word_network_graph(centrality_dict,  mode="text")
     > ```
     > Output (in Jupyter Notebook) :
-    > ![word_network_text](https://github.com/fingeredman/teanaps/blob/master/data/sample_image/word_network_text.png)
+    > ![word_network_text](https://raw.githubusercontent.com/fingeredman/teanaps-documents/main/data/sample_image/word_network_text.png)
 
     > Python Code (in Jupyter Notebook) :
     > ```python
@@ -838,7 +838,7 @@
     > co.get_word_network_graph(centrality_dict,  mode="markers+text")
     > ```
     > Output (in Jupyter Notebook) :
-    > ![word_network_markers_text](https://github.com/fingeredman/teanaps/blob/master/data/sample_image/word_network_markers_text.png)
+    > ![word_network_markers_text](https://raw.githubusercontent.com/fingeredman/teanaps-documents/main/data/sample_image/word_network_markers_text.png)
 
 ##### 3.5. `teanaps.text_analysis.SentimentAnalysis`
 
@@ -932,7 +932,7 @@
     > senti.draw_weight(sentence)
     > ```
     > Output (in Jupyter Notebook) :
-    > ![sentiment_pos_histogram](https://github.com/fingeredman/teanaps/blob/master/data/sample_image/sentiment_pos_histogram.png)
+    > ![sentiment_pos_histogram](https://raw.githubusercontent.com/fingeredman/teanaps-documents/main/data/sample_image/sentiment_pos_histogram.png)
 
     > Python Code (in Jupyter Notebook) :
     > ```python
@@ -940,7 +940,7 @@
     > senti.draw_weight(sentence)
     > ```
     > Output (in Jupyter Notebook) :
-    > ![sentiment_neg_histogram](https://github.com/fingeredman/teanaps/blob/master/data/sample_image/sentiment_neg_histogram.png)
+    > ![sentiment_neg_histogram](https://raw.githubusercontent.com/fingeredman/teanaps-documents/main/data/sample_image/sentiment_neg_histogram.png)
 
 - `teanaps.text_analysis.SentimentAnalysis.draw_sentence_weight(sentence)` [[Top]](https://github.com/fingeredman/teanaps/wiki/TEXT-ANALYSIS#teanaps-api-documentation)
   - 감성수준 분류에 참조된 각 각 형태소별 가중치를 하이라이트한 형태의 문장 그래프로 출력합니다.
@@ -956,7 +956,7 @@
     > senti.draw_sentence_weight(sentence)
     > ```
     > Output (in Jupyter Notebook) :
-    > ![sentiment_weight_pos](https://github.com/fingeredman/teanaps/blob/master/data/sample_image/sentiment_weight_pos.png)
+    > ![sentiment_weight_pos](https://raw.githubusercontent.com/fingeredman/teanaps-documents/main/data/sample_image/sentiment_weight_pos.png)
 
     > Python Code (in Jupyter Notebook) :
     > ```python
@@ -964,7 +964,7 @@
     > senti.draw_sentence_weight(sentence)
     > ```
     > Output (in Jupyter Notebook) :
-    > ![sentiment_weight_neg](https://github.com/fingeredman/teanaps/blob/master/data/sample_image/sentiment_weight_neg.png)
+    > ![sentiment_weight_neg](https://raw.githubusercontent.com/fingeredman/teanaps-documents/main/data/sample_image/sentiment_weight_neg.png)
 
 - `teanaps.text_analysis.SentimentAnalysis.get_sentiment_parse(sentence, neutral_th=0.3, , tagger="mecab", model_path="/model")` [[Top]](https://github.com/fingeredman/teanaps/wiki/TEXT-ANALYSIS#teanaps-api-documentation)
   - 문장의 각 어절에 대한 감성수준을 긍정 또는 부정으로 분류하고 그 가중치를 반환합니다.
@@ -1011,7 +1011,7 @@
     > senti.draw_sentiment_parse(token_list, weight_list)
     > ```
     > Output (in Jupyter Notebook) :
-    > ![sentiment_parse](https://github.com/fingeredman/teanaps/blob/master/data/sample_image/sentiment_parse.png)
+    > ![sentiment_parse](https://raw.githubusercontent.com/fingeredman/teanaps-documents/main/data/sample_image/sentiment_parse.png)
 
 ##### 3.6. `teanaps.text_analysis.DocumentSummarizer`
 
