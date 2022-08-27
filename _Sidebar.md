@@ -1,8 +1,8 @@
 Contents
 ---
 ◥&nbsp;&nbsp;**HOME**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [Notice](https://github.com/fingeredman/teanaps/wiki#teanaps-text-analysis-apis-for-education)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [What can you do with TEANAPS?](https://github.com/fingeredman/teanaps/wiki#notice)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [Notice](https://github.com/fingeredman/teanaps/wiki#notice)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [What can you do with TEANAPS?](https://github.com/fingeredman/teanaps/wiki#what-can-you-do-with-teanaps)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▸ [Why TEANAPS?](https://github.com/fingeredman/teanaps/wiki#why-teanaps)  
 
 ◥&nbsp;&nbsp;**INSTALL GUIDE**  
