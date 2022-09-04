@@ -46,6 +46,12 @@
   > docker attach teanaps-ubuntu
   > ```
 
+  #### 컨테이너 삭제
+  > Windows CMD or macOS Terminal :
+  > ```bash
+  > docker container rm teanaps-ubuntu
+  > ```
+
   #### `TEANAPS` 라이브러리 업데이트
   > Windows CMD or macOS Terminal :
   > ```bash
