@@ -63,7 +63,7 @@
   #### 컨테이너 내 `Jupyter Notebook` 실행
   > Windows CMD or macOS Terminal :
   > ```bash
-  > jupyter notebook --ip=0.0.0.0 --port=8888 --allow-host
+  > jupyter notebook --ip=0.0.0.0 --port=8888 --allow-root
   > ```
 
 ### Requirements
