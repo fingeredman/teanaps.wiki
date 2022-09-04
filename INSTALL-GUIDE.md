@@ -27,6 +27,12 @@
   > docker run -it -p 8888:8888 --name teanaps-ubuntu fingeredman/teanaps-ubuntu:latest
   > ```
 
+  #### 컨테이너 생성 및 실행 (Local 폴더 연결)
+  > Windows CMD or macOS Terminal :
+  > ```bash
+  > docker run -it -p 8888:8888 -v [Local 폴더 경로]:/home/teanaps_home/workspace/local --name teanaps-ubuntu fingeredman/teanaps-ubuntu:latest
+  > ```
+
   #### 컨테이너 종료
   > Windows CMD or macOS Terminal :
   > ```bash
@@ -43,7 +49,7 @@
   #### `TEANAPS` 라이브러리 업데이트
   > Windows CMD or macOS Terminal :
   > ```bash
-  > cd /home/teanaps_home/workspace
+  > cd /home/teanaps_home/anaconda3/lib/python3.7/site-packages
   > rm -r teanaps
   > git clone https://github.com/fingeredman/teanaps.git
   > ```
