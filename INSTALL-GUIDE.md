@@ -15,7 +15,7 @@
 - `Docker` 이미지를 활용해 가상환경을 구성하여 `TEANAPS`를 활용할 수 있습니다.
 - `Docker` 활용방법은 가이드 문서를 참고해주세요. ([Windows](https://github.com/fingeredman/teanaps-documents/blob/main/install_guide/teanaps_install_guide_docker_win_20220723_v1.0.pdf)/[macOS](https://github.com/fingeredman/teanaps-documents/blob/main/install_guide/teanaps_install_guide_docker_mac_20220723_v1.0.pdf))
 
-  #### 이미지 다운로드
+  #### 이미지 다운로드 (최신 이미지 업데이트)
   > Windows CMD or macOS Terminal :
   > ```bash
   > docker pull fingeredman/teanaps-ubuntu:latest
