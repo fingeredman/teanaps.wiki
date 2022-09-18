@@ -75,6 +75,10 @@
   > jupyter notebook --ip=0.0.0.0 --port=8888 --allow-root
   > ```
 
+  > Notes :  
+  > - 명령어 실행 후 아래 출현하는 URL을 Local 환경의 Chrome 브라우저에 입력하면 `Jupyter Notebook`에 접속할 수 있습니다.
+  > - Local 환경에 별도 설치된 `Jupyter Notebook`이 실행되고 있다면 종료해주세요.
+
 ### Requirements
 - [PyTorch](https://pytorch.org/) - *conda install pytorch=1.6.0*
 - [Gensim](https://pypi.org/project/gensim/) - *pip install gensim==3.8.3*
