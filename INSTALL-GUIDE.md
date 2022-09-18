@@ -33,7 +33,10 @@
   > docker run -it -p 8888:8888 -v [Local 폴더 경로]:/home/teanaps_home/workspace/local --name teanaps-ubuntu fingeredman/teanaps-ubuntu:latest
   > ```
 
-  #### 컨테이너 종료
+  > Notes :  
+  > - [Local 폴더 경로]에 공백이 포함되는 경우 전체 경로를 큰따옴표("C:\Windows\...")로 감싸주세요.
+
+  #### 컨테이너 환경에서 Local 환경으로 나가기
   > Windows CMD or macOS Terminal :
   > ```bash
   > exit
@@ -44,6 +47,12 @@
   > ```bash
   > docker start teanaps-ubuntu
   > docker attach teanaps-ubuntu
+  > ```
+
+  #### 컨테이너 종료
+  > Windows CMD or macOS Terminal :
+  > ```bash
+  > docker container stop teanaps-ubuntu
   > ```
 
   #### 컨테이너 삭제
