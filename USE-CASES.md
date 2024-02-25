@@ -11,6 +11,7 @@
 - (2022.02.) _윤정용, & 맹은경. (2022). 대학의 재직학습자를 위한 단기 영어프로그램 효과 분석. 현대영어교육._ [(Link)](https://kiss-kstudy-com-ssl.access.yonsei.ac.kr/Detail/Ar?key=4010282)
 - (2022.02.) _임동호, & 이소미. (2022). 빅데이터 텍스트마이닝을 활용한 공공체육시설 연구 동향 분석. 한국스포츠학회._ [(Link)](https://www-earticle-net-ssl.access.yonsei.ac.kr/Article/A422675)
 - (2021.12.) _김소담, 전병진 and 이소현. (2021). 악플의 원인 및 피해 관련 주요 요인 분석: 혼합 방법론 접근. 인터넷전자상거래연구, 21(6), 151-170._ [(Link)](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002793519)
+- (2021.11.) _김인혜, 최영균 and 윤상혁. (2021). 한·미 소비자의 친환경 제품과 친환경 소비에 대한 인식 차이: FGI 인터뷰와 토픽 모델링을 이용한 검증. 한국광고학회 추계정기학술대회, 21(6), 151-170._ [(Link)](https://www.koads.or.kr/new/board/download.asp?intNum=1124)
 - (2021.07.) _장혜지. (2021). 간편결제 어플리케이션 사용자 경험요인에 관한 연구 : 금융권 & 빅테크 비교를 중심으로. 연세대학교._ [(Link)](http://www.riss.kr/search/detail/DetailView.do?p_mat_type=be54d9b8bc7cdb09&control_no=93712841d91bda8bffe0bdc3ef48d419&outLink=K)
 - (2021.02.) _Jung, J. H., Chung, H. I., & Lee, Z. K. (2021). An Analysis of Mobile Food Delivery App'Baemin'by Using Text Mining and ARIMA Model. 디지털콘텐츠학회논문지 (J. DCS), 22(2), 291-299._ [(Link)](http://journal.dcs.or.kr/xml/28233/28233.pdf)
 - (2020.12.) _배다은. (2021). 개인 자산관리 핀테크 애플리케이션의 사용 결정요인에 관한 연구: 뱅크샐러드 사용자 대상 텍스트 마이닝 기법으로. 연세대학교._ [(Link)](http://www.riss.kr/search/detail/DetailView.do?p_mat_type=be54d9b8bc7cdb09&control_no=1f5915ae86c90d16ffe0bdc3ef48d419&outLink=K)
