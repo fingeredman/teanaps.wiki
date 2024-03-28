@@ -1,16 +1,5 @@
 ## Install Guide
 
-### Quick Start for `Google Colabotory`
-- `Google Colabotory` 환경에서 아래 코드를 실행하여 간단하게 `TEANAPS`를 설치하고 활용할 수 있습니다.
-- 링크를 통해 설치용 `Jupyter Notebook` 파일(install.ipynb)을 `Google Colabotory`로 열 수 있습니다. [(Link)](https://colab.research.google.com/github/fingeredman/teanaps/blob/master/install.ipynb)
-- `Google Colabotory` 활용방법은 [가이드 문서](https://github.com/fingeredman/teanaps-documents/blob/main/install_guide/teanaps_install_guide_colab_20220723_v1.0.pdf)를 참고해주세요.
-
-  > Python Code (in Jupyter Notebook) :
-  > ```python
-  > !git clone https://github.com/fingeredman/teanaps.git
-  > !python "teanaps/teanaps_setup.py"
-  > ```
-
 ### `Docker` for Everyone
 - `Docker` 이미지를 활용해 가상환경을 구성하여 `TEANAPS`를 활용할 수 있습니다.
 - `Docker` 활용방법은 가이드 문서를 참고해주세요. ([Windows](https://github.com/fingeredman/teanaps-documents/blob/main/install_guide/teanaps_install_guide_docker_win_20220723_v1.0.pdf)/[macOS](https://github.com/fingeredman/teanaps-documents/blob/main/install_guide/teanaps_install_guide_docker_mac_20220723_v1.0.pdf))
