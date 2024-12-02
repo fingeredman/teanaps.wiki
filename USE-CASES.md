@@ -1,12 +1,14 @@
 # `TEANAPS` Use Cases
 
 ## Journal
+- (2023.09.) _신효림, 최준호, & 오창훈. (2023). 텍스트 마이닝을 활용한 공공기관 서비스 로봇에 대한 사용자 리뷰 분석: 안내로봇 사례를 중심으로. The Journal of the Convergence on Culture Technology (JCCT), 9(1), 787-797._ [(Link)](https://koreascience.kr/article/JAKO202311540150123.pdf)
 - (2023.07.) _Shin, Y., Choi, J., & Kim, S. W. (2023). A Sentiment Analysis of Customer Reviews on the Connected Car using Text Mining: Focusing on the Comparison of UX Factors between Domestic-Overseas Brands. The Journal of the Convergence on Culture Technology._ [(Link)](https://koreascience.kr/article/JAKO202322957687397.page)
 - (2023.07.) _Lim, J. (2023). An Analysis of Child-Related Metaverse Perceptions through Text Mining: Focusing on comparison with news article and parent communities. In Proceedings of the 2023 8th International Conference on Intelligent Information Technology (ICIIT '23)._ [(Link)](https://dl-acm-org-ssl.access.yonsei.ac.kr/doi/abs/10.1145/3591569.3591588?)
 - (2023.03.) _Kim, S., Lee, J., Yoon, S. H., & Kim, H. W. (2023). How can we achieve better e-Learning success in the new normal?. Internet Research._ [(Link)](https://www-emerald-com-ssl.access.yonsei.ac.kr/insight/content/doi/10.1108/INTR-05-2021-0310/full/html)
 - (2022.12.) _김혜성, 김세형, 강주영. (2022). 인플루언서 마케팅 효과 증진을 위한 유사충성도 개념 기반 유튜버 팬덤의 충성도 분석: 패션 유튜버를 중심으로. 서비스경영학회지._ [(Link)](https://www-dbpia-co-kr-ssl.access.yonsei.ac.kr/journal/articleDetail?nodeId=NODE11184626)
 - (2022.07.) _신효림, & 최준호. (2022). 텍스트 마이닝을 활용한 웹툰 애플리케이션 사용자 리뷰 분석. The Journal of the Convergence on Culture Technology (JCCT)._ [(Link)](https://www-earticle-net-ssl.access.yonsei.ac.kr/Article/A415607)
 - (2022.03.) _Kim, S., Lee, J., Yoon, S. H., & Kim, H. W. (2022). How can we achieve better e-Learning success in the new normal?. Internet Research._ [(Link)](https://www.emerald.com/insight/content/doi/10.1108/INTR-05-2021-0310/full/html)
+- (2022.02.) _정성윤, & 김남곤. (2022). 국가하천 점용 콘텐츠에 대한 연관어 분석-전라도 지역을 중심으로. 한국산학기술학회 논문지, 23(2), 203-212._ [(Link)](https://www.kais99.org/jkais/journal/Vol23No02/vol23no02p24.pdf)
 - (2022.02.) _윤상혁, 양지훈, 한진영, 김형진. (2022). 메타버스 성공 요인 분석을 위한 탐색적 연구 : 텍스트 마이닝과 인터뷰 혼합방법론. 인터넷전자상거래연구._ [(Link)](https://www-dbpia-co-kr-ssl.access.yonsei.ac.kr/journal/articleDetail?nodeId=NODE11044726)
 - (2022.02.) _윤정용, & 맹은경. (2022). 대학의 재직학습자를 위한 단기 영어프로그램 효과 분석. 현대영어교육._ [(Link)](https://kiss-kstudy-com-ssl.access.yonsei.ac.kr/Detail/Ar?key=4010282)
 - (2022.02.) _임동호, & 이소미. (2022). 빅데이터 텍스트마이닝을 활용한 공공체육시설 연구 동향 분석. 한국스포츠학회._ [(Link)](https://www-earticle-net-ssl.access.yonsei.ac.kr/Article/A422675)
